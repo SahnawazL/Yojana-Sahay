@@ -333,7 +333,7 @@
     "linkAlive": true
   },
   "pmsby": {
-    "lastVerified": "2026-10-17T21:37:39.571Z",
+    "lastVerified": "2026-11-28T21:35:21.233Z",
     "httpStatus": 200,
     "confidence": 0,
     "linkAlive": true
@@ -345,14 +345,16 @@
     "linkAlive": true
   },
   "pmvishwakarma": {
-    "lastVerified": "2026-10-18T08:46:57.937Z",
+    "lastVerified": "2026-11-28T21:35:59.473Z",
     "httpStatus": 200,
     "confidence": 0,
     "linkAlive": true
   },
   "pmsvanidhi": {
-    "lastVerified": "2026-10-18T08:46:55.843Z",
-    "confidence": 0
+    "lastVerified": "2026-11-28T21:35:46.536Z",
+    "confidence": 0,
+    "httpStatus": 200,
+    "linkAlive": true
   },
   "sukanya": {
     "lastVerified": "2026-10-21T21:34:34.175Z",
@@ -361,7 +363,7 @@
     "linkAlive": true
   },
   "pmmvy": {
-    "lastVerified": "2026-10-17T21:37:00.502Z",
+    "lastVerified": "2026-11-28T21:34:42.497Z",
     "confidence": 0,
     "httpStatus": 200,
     "linkAlive": true
@@ -413,7 +415,7 @@
     "linkAlive": true
   },
   "pmpsmy": {
-    "lastVerified": "2026-10-17T21:37:02.592Z",
+    "lastVerified": "2026-11-28T21:34:43.944Z",
     "httpStatus": 200,
     "confidence": 0,
     "linkAlive": true
@@ -541,11 +543,13 @@
     "linkAlive": true
   },
   "pmvvy": {
-    "lastVerified": "2026-10-18T08:47:26.311Z",
-    "confidence": 0
+    "lastVerified": "2026-11-28T21:36:22.527Z",
+    "confidence": 0,
+    "httpStatus": 200,
+    "linkAlive": true
   },
   "pmmsy": {
-    "lastVerified": "2026-10-17T21:36:39.318Z",
+    "lastVerified": "2026-11-28T21:34:15.304Z",
     "confidence": 0,
     "httpStatus": 200,
     "linkAlive": true
@@ -557,10 +561,11 @@
     "linkAlive": true
   },
   "pms_sc_st": {
-    "lastVerified": "2026-10-17T21:37:27.151Z",
-    "confidence": 0,
+    "lastVerified": "2026-11-28T21:35:09.127Z",
+    "confidence": 0.5,
     "httpStatus": 200,
-    "linkAlive": true
+    "linkAlive": true,
+    "isActive": true
   },
   "naps": {
     "lastVerified": "2026-11-25T21:33:44.005Z",
@@ -581,13 +586,13 @@
     "linkAlive": true
   },
   "premat_st_scholarship": {
-    "lastVerified": "2026-10-18T08:47:40.535Z",
+    "lastVerified": "2026-11-28T21:36:36.874Z",
     "httpStatus": 200,
     "confidence": 0,
     "linkAlive": true
   },
   "pmlvmy": {
-    "lastVerified": "2026-10-17T21:36:19.227Z",
+    "lastVerified": "2026-11-28T21:34:13.840Z",
     "httpStatus": 200,
     "confidence": 0,
     "linkAlive": true
@@ -629,18 +634,19 @@
     "linkAlive": true
   },
   "premat_sc": {
-    "lastVerified": "2026-10-30T21:33:44.088Z",
+    "lastVerified": "2026-11-28T21:36:24.160Z",
     "httpStatus": 200,
-    "confidence": 1,
+    "confidence": 0,
     "linkAlive": true,
     "isActive": true,
     "lastDate": "2026-10-31"
   },
   "pms_obc": {
-    "lastVerified": "2026-10-17T21:37:14.532Z",
-    "confidence": 0,
+    "lastVerified": "2026-11-28T21:34:56.252Z",
+    "confidence": 0.5,
     "httpStatus": 200,
-    "linkAlive": true
+    "linkAlive": true,
+    "isActive": true
   },
   "tn_pudhumai_penn": {
     "lastVerified": "2026-10-21T21:37:34.034Z",
@@ -3112,13 +3118,13 @@
     "confidence": 0
   },
   "punjab_ashirwad": {
-    "lastVerified": "2026-10-18T08:48:05.406Z",
+    "lastVerified": "2026-11-28T21:37:03.312Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
   },
   "punjab_atta_dal": {
-    "lastVerified": "2026-10-18T08:48:20.901Z",
+    "lastVerified": "2026-11-28T21:37:13.762Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -3148,7 +3154,7 @@
     "linkAlive": true
   },
   "punjab_budhapa_pension": {
-    "lastVerified": "2026-10-18T08:48:42.915Z",
+    "lastVerified": "2026-11-28T21:37:40.060Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -3202,7 +3208,7 @@
     "confidence": 0
   },
   "punjab_bocw_welfare": {
-    "lastVerified": "2026-10-18T08:48:30.603Z",
+    "lastVerified": "2026-11-28T21:37:27.931Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -3238,7 +3244,7 @@
     "confidence": 0
   },
   "puducherry_cm_scholarship": {
-    "lastVerified": "2026-10-18T08:47:52.902Z",
+    "lastVerified": "2026-11-28T21:36:50.272Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -3290,7 +3296,7 @@
     "confidence": 0
   },
   "pmss_defence": {
-    "lastVerified": "2026-10-18T08:46:26.163Z",
+    "lastVerified": "2026-11-28T21:35:33.933Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
