@@ -1277,19 +1277,19 @@
     "confidence": 0
   },
   "raj_palanhar": {
-    "lastVerified": "2026-10-19T21:36:43.924Z",
+    "lastVerified": "2026-12-01T21:34:39.292Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
   },
   "raj_rajshri": {
-    "lastVerified": "2026-10-19T21:37:35.366Z",
+    "lastVerified": "2026-12-01T21:35:04.481Z",
     "confidence": 0,
     "linkAlive": true,
     "httpStatus": 200
   },
   "raj_wfh_mahila": {
-    "lastVerified": "2026-10-20T21:35:21.440Z",
+    "lastVerified": "2026-12-01T21:37:29.396Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -1317,13 +1317,13 @@
     "confidence": 0
   },
   "raj_tarbandi": {
-    "lastVerified": "2026-10-20T21:34:21.596Z",
+    "lastVerified": "2026-12-01T21:36:06.475Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
   },
   "raj_krishak_sathi": {
-    "lastVerified": "2026-10-19T21:36:05.759Z",
+    "lastVerified": "2026-12-01T21:33:43.341Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -1335,17 +1335,17 @@
     "confidence": 0
   },
   "raj_vishwakarma_kamgar": {
-    "lastVerified": "2026-10-20T21:35:19.846Z",
+    "lastVerified": "2026-12-01T21:37:26.337Z",
     "confidence": 0,
     "httpStatus": 200,
     "linkAlive": true
   },
   "raj_ssp_pension": {
-    "lastVerified": "2026-10-20T21:34:00.686Z",
+    "lastVerified": "2026-12-01T21:35:43.216Z",
     "confidence": 0
   },
   "raj_yuva_sambal": {
-    "lastVerified": "2026-10-20T21:35:34.003Z",
+    "lastVerified": "2026-12-01T21:37:40.090Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -1357,13 +1357,13 @@
     "confidence": 0
   },
   "raj_sinchai_pipeline": {
-    "lastVerified": "2026-10-20T21:33:43.847Z",
+    "lastVerified": "2026-12-01T21:35:29.478Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
   },
   "raj_mlupy": {
-    "lastVerified": "2026-10-19T21:36:31.492Z",
+    "lastVerified": "2026-12-01T21:34:26.218Z",
     "confidence": 0,
     "linkAlive": true,
     "httpStatus": 200
@@ -1375,7 +1375,7 @@
     "confidence": 0
   },
   "raj_vishesh_yogyajan": {
-    "lastVerified": "2026-10-20T21:34:47.094Z",
+    "lastVerified": "2026-12-01T21:36:47.327Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -1391,7 +1391,7 @@
     "confidence": 0
   },
   "raj_teerth_yatra": {
-    "lastVerified": "2026-10-20T21:34:36.973Z",
+    "lastVerified": "2026-12-01T21:36:46.051Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -1403,7 +1403,7 @@
     "httpStatus": 200
   },
   "raj_rsldc_skill": {
-    "lastVerified": "2026-10-19T21:37:39.398Z",
+    "lastVerified": "2026-12-01T21:35:16.505Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -1415,7 +1415,7 @@
     "confidence": 0
   },
   "raj_polyhouse": {
-    "lastVerified": "2026-10-19T21:36:56.734Z",
+    "lastVerified": "2026-12-01T21:34:51.491Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -1425,10 +1425,10 @@
     "confidence": 0
   },
   "raj_minority_scholarship": {
-    "lastVerified": "2026-10-19T21:36:20.646Z",
+    "lastVerified": "2026-12-01T21:34:24.837Z",
     "httpStatus": 200,
     "linkAlive": true,
-    "confidence": 0.5,
+    "confidence": 0,
     "lastDate": "2026-08-10"
   },
   "raj_bocw_welfare": {
@@ -3544,7 +3544,7 @@
     "confidence": 0
   },
   "raj_swami_vivekananda_scholarship": {
-    "lastVerified": "2026-10-20T21:34:09.443Z",
+    "lastVerified": "2026-12-01T21:35:54.540Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
