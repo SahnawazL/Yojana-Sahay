@@ -649,7 +649,7 @@
     "isActive": true
   },
   "tn_pudhumai_penn": {
-    "lastVerified": "2026-10-21T21:37:34.034Z",
+    "lastVerified": "2026-12-03T21:33:55.341Z",
     "httpStatus": 200,
     "confidence": 0,
     "linkAlive": true
@@ -673,7 +673,7 @@
     "linkAlive": true
   },
   "tn_solar_green_house": {
-    "lastVerified": "2026-10-22T21:34:10.574Z",
+    "lastVerified": "2026-12-03T21:34:07.709Z",
     "httpStatus": 200,
     "confidence": 0,
     "linkAlive": true
@@ -691,13 +691,13 @@
     "linkAlive": true
   },
   "tn_needs_entrepreneur": {
-    "lastVerified": "2026-10-21T21:37:21.462Z",
+    "lastVerified": "2026-12-03T21:33:42.596Z",
     "httpStatus": 200,
     "confidence": 0,
     "linkAlive": true
   },
   "tn_vetri_nichayam": {
-    "lastVerified": "2026-10-22T21:35:25.072Z",
+    "lastVerified": "2026-12-03T21:35:00.280Z",
     "httpStatus": 200,
     "confidence": 0,
     "linkAlive": true
@@ -922,7 +922,7 @@
     "httpStatus": 200
   },
   "ts_aarogyasri": {
-    "lastVerified": "2026-10-23T21:34:37.401Z",
+    "lastVerified": "2026-12-03T21:37:26.807Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -940,7 +940,7 @@
     "confidence": 0
   },
   "ts_epass_fee": {
-    "lastVerified": "2026-10-23T21:34:51.480Z",
+    "lastVerified": "2026-12-03T21:37:40.427Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -1570,7 +1570,7 @@
     "confidence": 0
   },
   "ts_dalit_bandhu": {
-    "lastVerified": "2026-10-23T21:34:44.434Z",
+    "lastVerified": "2026-12-03T21:37:28.241Z",
     "linkAlive": true,
     "httpStatus": 200,
     "confidence": 0
@@ -1703,19 +1703,19 @@
     "confidence": 0
   },
   "tripura_cm_krishak_samridhi": {
-    "lastVerified": "2026-10-22T21:36:12.627Z",
+    "lastVerified": "2026-12-03T21:35:10.219Z",
     "linkAlive": true,
     "httpStatus": 200,
     "confidence": 0
   },
   "tripura_mukhyamantri_swasthya": {
-    "lastVerified": "2026-10-22T21:37:01.121Z",
+    "lastVerified": "2026-12-03T21:36:00.573Z",
     "linkAlive": true,
     "httpStatus": 200,
     "confidence": 0
   },
   "tripura_cm_scholarship": {
-    "lastVerified": "2026-10-22T21:36:15.921Z",
+    "lastVerified": "2026-12-03T21:35:15.449Z",
     "linkAlive": true,
     "httpStatus": 200,
     "confidence": 0
@@ -1788,7 +1788,7 @@
     "confidence": 0
   },
   "tn_stamp_duty_women": {
-    "lastVerified": "2026-10-22T21:34:46.601Z",
+    "lastVerified": "2026-12-03T21:34:48.919Z",
     "confidence": 0,
     "linkAlive": true,
     "httpStatus": 410
@@ -3562,16 +3562,16 @@
     "confidence": 0
   },
   "tripura_konya_atmonirbhor_free": {
-    "lastVerified": "2026-10-22T21:36:57.558Z"
+    "lastVerified": "2026-12-03T21:35:57.312Z"
   },
   "tripura_swavalamban_self_employment": {
-    "lastVerified": "2026-10-22T21:37:43.019Z",
+    "lastVerified": "2026-12-03T21:36:40.062Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
   },
   "tripura_yuva_yogayog_special": {
-    "lastVerified": "2026-10-23T21:34:00.393Z",
+    "lastVerified": "2026-12-03T21:36:56.863Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
