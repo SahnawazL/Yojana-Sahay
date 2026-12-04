@@ -305,7 +305,7 @@
     "linkAlive": true
   },
   "ujjwala": {
-    "lastVerified": "2026-10-24T21:34:47.684Z",
+    "lastVerified": "2026-12-04T21:37:19.536Z",
     "httpStatus": 200,
     "confidence": 0,
     "linkAlive": true
@@ -916,7 +916,7 @@
     "confidence": 0
   },
   "ts_rythu_bandhu": {
-    "lastVerified": "2026-10-23T21:36:19.407Z",
+    "lastVerified": "2026-12-04T21:35:10.502Z",
     "confidence": 0,
     "linkAlive": true,
     "httpStatus": 200
@@ -928,13 +928,13 @@
     "confidence": 0
   },
   "ts_kalyana_lakshmi": {
-    "lastVerified": "2026-10-23T21:35:03.978Z",
+    "lastVerified": "2026-12-04T21:33:54.818Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
   },
   "ts_shaadi_mubarak": {
-    "lastVerified": "2026-10-23T21:36:46.183Z",
+    "lastVerified": "2026-12-04T21:35:35.306Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -946,7 +946,7 @@
     "confidence": 0
   },
   "ts_task_skill": {
-    "lastVerified": "2026-10-24T21:34:05.211Z",
+    "lastVerified": "2026-12-04T21:37:10.068Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -1528,7 +1528,7 @@
     "confidence": 0
   },
   "uk_atal_ayushman": {
-    "lastVerified": "2026-10-24T21:35:03.127Z",
+    "lastVerified": "2026-12-04T21:37:31.866Z",
     "linkAlive": true,
     "httpStatus": 200,
     "confidence": 0
@@ -1558,13 +1558,13 @@
     "confidence": 0
   },
   "ts_t_pride": {
-    "lastVerified": "2026-10-23T21:37:59.997Z",
+    "lastVerified": "2026-12-04T21:37:05.871Z",
     "linkAlive": true,
     "httpStatus": 200,
     "confidence": 0
   },
   "ts_prematric_scholarship": {
-    "lastVerified": "2026-10-23T21:35:53.883Z",
+    "lastVerified": "2026-12-04T21:34:45.113Z",
     "linkAlive": true,
     "httpStatus": 200,
     "confidence": 0
@@ -1576,41 +1576,43 @@
     "confidence": 0
   },
   "ts_stree_nidhi": {
-    "lastVerified": "2026-10-23T21:36:56.712Z",
+    "lastVerified": "2026-12-04T21:35:56.188Z",
     "linkAlive": true,
     "httpStatus": 200,
     "confidence": 0.5,
     "lastDate": "2026-05-29"
   },
   "ts_micro_irrigation": {
-    "lastVerified": "2026-10-23T21:35:16.387Z",
+    "lastVerified": "2026-12-04T21:34:09.504Z",
     "linkAlive": true,
     "httpStatus": 200,
     "confidence": 0
   },
   "ts_overseas_scholarship": {
-    "lastVerified": "2026-10-23T21:35:41.456Z",
+    "lastVerified": "2026-12-04T21:34:32.331Z",
     "linkAlive": true,
     "httpStatus": 200,
     "confidence": 0
   },
   "ts_minority_scholarship": {
-    "lastVerified": "2026-10-23T21:35:29.012Z",
+    "lastVerified": "2026-12-04T21:34:19.776Z",
     "linkAlive": true,
     "httpStatus": 200,
     "confidence": 0
   },
   "ts_t_fiber": {
-    "lastVerified": "2026-10-23T21:37:21.162Z",
+    "lastVerified": "2026-12-04T21:36:29.048Z",
     "linkAlive": true,
     "httpStatus": 200,
     "confidence": 0
   },
   "ts_rajiv_yuva_vikasam": {
-    "lastVerified": "2026-10-23T21:36:06.462Z",
-    "confidence": 0,
+    "lastVerified": "2026-12-04T21:34:57.441Z",
+    "confidence": 1,
     "linkAlive": true,
-    "httpStatus": 200
+    "httpStatus": 200,
+    "isActive": true,
+    "lastDate": "2026-12-31"
   },
   "odisha_samrudha_krushak": {
     "lastVerified": "2026-11-26T21:35:00.461Z",
@@ -3577,7 +3579,7 @@
     "confidence": 0
   },
   "ts_sewing_machines_distribution": {
-    "lastVerified": "2026-10-23T21:36:31.735Z",
+    "lastVerified": "2026-12-04T21:35:22.868Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 1,
@@ -3777,7 +3779,7 @@
     "lastDate": "2026-07-27"
   },
   "ts_indiramma_minority_mahila": {
-    "lastVerified": "2026-11-06T21:33:57.377Z",
+    "lastVerified": "2026-12-04T21:33:46.050Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
