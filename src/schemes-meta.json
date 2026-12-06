@@ -317,7 +317,7 @@
     "linkAlive": true
   },
   "vriddhapension": {
-    "lastVerified": "2026-10-26T21:37:48.270Z",
+    "lastVerified": "2026-12-06T21:34:33.135Z",
     "confidence": 0,
     "httpStatus": 200,
     "linkAlive": true
@@ -775,49 +775,49 @@
     "confidence": 0
   },
   "wb_kanyashree": {
-    "lastVerified": "2026-10-27T21:34:48.567Z",
+    "lastVerified": "2026-12-06T21:35:12.104Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
   },
   "wb_rupashree": {
-    "lastVerified": "2026-10-27T21:35:42.968Z",
+    "lastVerified": "2026-12-06T21:36:04.163Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
   },
   "wb_student_credit_card": {
-    "lastVerified": "2026-10-27T21:36:04.919Z",
+    "lastVerified": "2026-12-06T21:36:27.397Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
   },
   "wb_shikshashree": {
-    "lastVerified": "2026-10-27T21:35:54.637Z",
+    "lastVerified": "2026-12-06T21:36:14.008Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
   },
   "wb_aikyashree": {
-    "lastVerified": "2026-10-27T21:33:44.307Z",
+    "lastVerified": "2026-12-06T21:34:34.121Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
   },
   "wb_yuvashree": {
-    "lastVerified": "2026-10-27T21:37:08.312Z",
+    "lastVerified": "2026-12-06T21:37:03.879Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
   },
   "wb_utkarsh_bangla": {
-    "lastVerified": "2026-10-27T21:36:34.111Z",
+    "lastVerified": "2026-12-06T21:36:51.732Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
   },
   "wb_krishak_bandhu": {
-    "lastVerified": "2026-10-27T21:34:55.838Z",
+    "lastVerified": "2026-12-06T21:35:23.823Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -1832,19 +1832,19 @@
     "linkAlive": true
   },
   "aicte_pragati": {
-    "lastVerified": "2026-10-27T21:37:23.855Z",
+    "lastVerified": "2026-12-06T21:37:29.665Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
   },
   "aicte_saksham": {
-    "lastVerified": "2026-10-27T21:37:35.387Z",
+    "lastVerified": "2026-12-06T21:37:42.023Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
   },
   "agniveer": {
-    "lastVerified": "2026-10-27T21:37:12.080Z",
+    "lastVerified": "2026-12-06T21:37:16.780Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -3084,19 +3084,19 @@
     "isActive": true
   },
   "wb_lakshmir_bhandar": {
-    "lastVerified": "2026-10-27T21:35:24.854Z",
+    "lastVerified": "2026-12-06T21:35:36.842Z",
     "confidence": 0,
     "linkAlive": true,
     "httpStatus": 200
   },
   "wb_swasthya_sathi": {
-    "lastVerified": "2026-10-27T21:36:16.776Z",
+    "lastVerified": "2026-12-06T21:36:39.407Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
   },
   "wb_jai_bangla_pension": {
-    "lastVerified": "2026-10-27T21:34:29.637Z",
+    "lastVerified": "2026-12-06T21:34:59.142Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -3108,7 +3108,7 @@
     "confidence": 0
   },
   "up_yuva_udyami": {
-    "lastVerified": "2026-10-26T21:37:08.189Z",
+    "lastVerified": "2026-12-06T21:33:55.293Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -3650,19 +3650,25 @@
     "confidence": 0
   },
   "up_yuva_swarojgar": {
-    "lastVerified": "2026-10-26T21:36:54.985Z",
+    "lastVerified": "2026-12-06T21:33:42.350Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
   },
   "viksit_bharat_rozgar": {
-    "lastVerified": "2026-10-26T21:37:27.148Z"
+    "lastVerified": "2026-12-06T21:34:07.418Z",
+    "httpStatus": 200,
+    "linkAlive": true,
+    "confidence": 0
   },
   "wb_annapurna_bhandar": {
-    "lastVerified": "2026-10-27T21:34:28.006Z"
+    "lastVerified": "2026-12-06T21:34:46.860Z",
+    "httpStatus": 200,
+    "linkAlive": true,
+    "confidence": 0
   },
   "wb_pmkisan_topup": {
-    "lastVerified": "2026-10-27T21:35:26.679Z",
+    "lastVerified": "2026-12-06T21:35:49.363Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
