@@ -1,6 +1,6 @@
 {
   "assam_orunodoi": {
-    "lastVerified": "2026-11-19T14:40:52.199Z",
+    "lastVerified": "2026-12-09T21:34:33.848Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -12,13 +12,13 @@
     "confidence": 0
   },
   "assam_nijut_moina": {
-    "lastVerified": "2026-11-19T14:40:52.199Z",
+    "lastVerified": "2026-12-09T21:34:19.953Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
   },
   "assam_pragyan_bharati": {
-    "lastVerified": "2026-11-19T14:42:24.712Z",
+    "lastVerified": "2026-12-09T21:34:46.035Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -36,7 +36,7 @@
     "confidence": 0
   },
   "assam_swanirbhar_naari": {
-    "lastVerified": "2026-11-19T14:43:20.560Z",
+    "lastVerified": "2026-12-09T21:36:37.054Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -48,7 +48,7 @@
     "confidence": 0
   },
   "assam_mukhyamantri_atmanirbhar": {
-    "lastVerified": "2026-11-19T14:43:20.560Z",
+    "lastVerified": "2026-12-09T21:33:55.523Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -60,7 +60,7 @@
     "confidence": 0
   },
   "assam_svayem": {
-    "lastVerified": "2026-11-19T14:45:49.778Z",
+    "lastVerified": "2026-12-09T21:36:24.051Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -90,7 +90,7 @@
     "confidence": 0
   },
   "assam_sarothi": {
-    "lastVerified": "2026-11-19T14:46:56.664Z",
+    "lastVerified": "2026-12-09T21:34:58.676Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -108,13 +108,13 @@
     "confidence": 0
   },
   "assam_silpi_pension": {
-    "lastVerified": "2026-11-19T14:47:36.180Z",
+    "lastVerified": "2026-12-09T21:35:25.689Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
   },
   "assam_shishu_seva": {
-    "lastVerified": "2026-11-19T14:55:08.673Z",
+    "lastVerified": "2026-12-09T21:35:11.446Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -126,7 +126,7 @@
     "confidence": 0
   },
   "assam_mmua": {
-    "lastVerified": "2026-11-19T14:56:18.063Z",
+    "lastVerified": "2026-12-09T21:33:43.213Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -160,7 +160,7 @@
     "confidence": 0
   },
   "assam_sports_scholarship": {
-    "lastVerified": "2026-11-20T21:23:11.768Z",
+    "lastVerified": "2026-12-09T21:36:12.932Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 1,
@@ -168,13 +168,13 @@
     "lastDate": "2026-03-25"
   },
   "assam_obc_scholarship": {
-    "lastVerified": "2026-11-20T21:23:11.768Z",
+    "lastVerified": "2026-12-09T21:34:21.484Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
   },
   "assam_solar_pump": {
-    "lastVerified": "2026-11-19T14:40:52.199Z",
+    "lastVerified": "2026-12-09T21:35:58.186Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 1,
@@ -289,7 +289,7 @@
     "linkAlive": true
   },
   "ayushman": {
-    "lastVerified": "2026-11-01T21:34:55.162Z",
+    "lastVerified": "2026-12-09T21:36:57.659Z",
     "confidence": 0
   },
   "scholarship": {
@@ -311,7 +311,7 @@
     "linkAlive": true
   },
   "betibachao": {
-    "lastVerified": "2026-11-01T21:34:58.818Z",
+    "lastVerified": "2026-12-09T21:37:01.852Z",
     "httpStatus": 200,
     "confidence": 0,
     "linkAlive": true
@@ -3734,13 +3734,16 @@
     "lastVerified": "2026-11-16T21:35:59.089Z"
   },
   "bihar_bcebc_scholarship": {
-    "lastVerified": "2026-11-01T21:35:11.259Z"
+    "lastVerified": "2026-12-09T21:37:15.820Z"
   },
   "assam_speed_phase_duck": {
-    "lastVerified": "2026-11-20T21:23:11.768Z"
+    "lastVerified": "2026-12-09T21:36:10.540Z",
+    "httpStatus": 200,
+    "linkAlive": true,
+    "confidence": 0
   },
   "bihar_bocw_matritva": {
-    "lastVerified": "2026-11-01T21:35:24.504Z"
+    "lastVerified": "2026-12-09T21:37:29.069Z"
   },
   "bihar_bocw_mrityu": {
     "lastVerified": "2026-11-01T21:35:37.780Z"
@@ -3749,10 +3752,10 @@
     "lastVerified": "2026-11-01T21:35:48.401Z"
   },
   "bihar_civil_seva_ebc": {
-    "lastVerified": "2026-11-01T21:35:59.485Z",
+    "lastVerified": "2026-12-09T21:37:39.436Z",
     "httpStatus": 200,
     "linkAlive": true,
-    "confidence": 0
+    "confidence": 0.49
   },
   "bihar_disability_pension": {
     "lastVerified": "2026-11-01T21:36:26.549Z",
