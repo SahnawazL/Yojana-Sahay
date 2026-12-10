@@ -969,4 +969,38 @@ export const PUNJAB_SCHEMES = [
   },
   // </auto-scheme id="punjab_meri_rasoi">
 
+  // <auto-scheme id="punjab_mukh_sehat"> added by Scheme Discovery agent on 2026-12-01 · source: https://medicaldialogues.in/news/health/punjab-govt-launches-rs-10-lakh-free-healthcare-scheme-for-every-family-163323
+  {
+    id: "punjab_mukh_sehat",
+    icon: "🏥", color: "#0369A1", scope: "state", state: "Punjab",
+    ministry: { en: "Health", hi: "स्वास्थ्य" },
+    name:    { en: "Mukh Mantri Sehat Yojna", hi: "मुख्यमंत्री स्वास्थ्य योजना" },
+    benefit: { en: "Free treatment up to ₹10 lakh per family", hi: "प्रति परिवार ₹10 लाख तक मुफ्त उपचार" },
+    tag:     { en: "Free treatment", hi: "मुफ्त उपचार" },
+    annual: 1000000,
+    apply:   { en: "https://medicaldialogues.in/news/health/punjab-govt-launches-rs-10-lakh-free-healthcare-scheme-for-every-family-163323", hi: "https://medicaldialogues.in/news/health/punjab-govt-launches-rs-10-lakh-free-healthcare-scheme-for-every-family-163323" }, applyType: "offline",
+    docs:    { en: ["Aadhaar Card"],
+               hi: ["आधार कार्ड"] },
+    autoAdded: "2026-12-01", source: "https://medicaldialogues.in/news/health/punjab-govt-launches-rs-10-lakh-free-healthcare-scheme-for-every-family-163323",
+    match: (a) => a.state === "Punjab" && a.who === "general",
+  },
+  // </auto-scheme id="punjab_mukh_sehat">
+
+  // <auto-scheme id="punjab_monthly_financial_assistance"> added by Scheme Discovery agent on 2026-12-01 · source: https://m.thewire.in/government/punjab-elections-bhagwant-mann-launches-cash-transfer-scheme
+  {
+    id: "punjab_monthly_financial_assistance",
+    icon: "👩", color: "#BE185D", scope: "state", state: "Punjab",
+    ministry: { en: "Punjab Government", hi: "पंजाब सरकार" },
+    name:    { en: "Monthly Financial Assistance Scheme for Women", hi: "मासिक वित्तीय सहायता योजना महिलाओं के लिए" },
+    benefit: { en: "₹1,000/month for general women, ₹1,500/month for SC women", hi: "सामान्य महिलाओं के लिए ₹1,000/माह, SC महिलाओं के लिए ₹1,500/माह" },
+    tag:     { en: "Cash Transfer", hi: "नकद हस्तांतरण" },
+    annual: 12000,
+    apply:   { en: "https://m.thewire.in/government/punjab-elections-bhagwant-mann-launches-cash-transfer-scheme", hi: "https://m.thewire.in/government/punjab-elections-bhagwant-mann-launches-cash-transfer-scheme" }, applyType: "offline",
+    docs:    { en: ["Aadhaar Card"],
+               hi: ["आधार कार्ड"] },
+    autoAdded: "2026-12-01", source: "https://m.thewire.in/government/punjab-elections-bhagwant-mann-launches-cash-transfer-scheme",
+    match: (a) => a.state === "Punjab" && a.who === "women" && ["general","sc"].includes(a.caste),
+  },
+  // </auto-scheme id="punjab_monthly_financial_assistance">
+
 ];
