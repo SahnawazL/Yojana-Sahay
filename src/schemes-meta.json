@@ -182,7 +182,7 @@
     "lastDate": "2026-03-31"
   },
   "bihar_kanya_utthan": {
-    "lastVerified": "2026-11-01T21:37:51.562Z",
+    "lastVerified": "2026-12-10T21:36:21.923Z",
     "httpStatus": 200,
     "confidence": 0,
     "linkAlive": true
@@ -194,11 +194,11 @@
     "linkAlive": true
   },
   "bihar_mahila_udyami": {
-    "lastVerified": "2026-11-02T21:34:47.645Z",
+    "lastVerified": "2026-12-10T21:37:25.917Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0.5,
-    "lastDate": "2026-06-30"
+    "lastDate": "2026-06-24"
   },
   "bihar_sc_st_udyami": {
     "lastVerified": "2026-11-02T21:36:10.873Z",
@@ -215,7 +215,7 @@
     "lastDate": "2026-06-30"
   },
   "bihar_laghu_udyami": {
-    "lastVerified": "2026-11-02T21:34:10.819Z",
+    "lastVerified": "2026-12-10T21:36:48.237Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 1,
@@ -235,31 +235,31 @@
     "linkAlive": true
   },
   "bihar_kushal_yuva": {
-    "lastVerified": "2026-11-02T21:34:00.852Z",
+    "lastVerified": "2026-12-10T21:36:35.923Z",
     "httpStatus": 200,
     "confidence": 0,
     "linkAlive": true
   },
   "bihar_fasal_sahayata": {
-    "lastVerified": "2026-11-01T21:37:09.256Z",
+    "lastVerified": "2026-12-10T21:35:40.906Z",
     "httpStatus": 200,
     "confidence": 0,
     "linkAlive": true
   },
   "bihar_krishi_input": {
-    "lastVerified": "2026-11-02T21:33:44.664Z",
+    "lastVerified": "2026-12-10T21:36:23.259Z",
     "httpStatus": 200,
     "confidence": 0,
     "linkAlive": true
   },
   "bihar_diesel_anudan": {
-    "lastVerified": "2026-11-01T21:36:11.717Z",
+    "lastVerified": "2026-12-10T21:34:45.963Z",
     "httpStatus": 200,
     "confidence": 0,
     "linkAlive": true
   },
   "bihar_gram_parivahan": {
-    "lastVerified": "2026-11-01T21:37:13.154Z",
+    "lastVerified": "2026-12-10T21:35:42.443Z",
     "httpStatus": 200,
     "confidence": 0,
     "linkAlive": true
@@ -1767,7 +1767,7 @@
     "confidence": 0
   },
   "bihar_minority_scholarship": {
-    "lastVerified": "2026-11-02T21:35:56.340Z",
+    "lastVerified": "2026-12-10T21:38:05.112Z",
     "confidence": 0
   },
   "jk_super75_scholarship": {
@@ -3758,19 +3758,19 @@
     "confidence": 0.49
   },
   "bihar_disability_pension": {
-    "lastVerified": "2026-11-01T21:36:26.549Z",
+    "lastVerified": "2026-12-10T21:34:58.308Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
   },
   "bihar_laxmibai_pension": {
-    "lastVerified": "2026-11-02T21:34:26.368Z",
+    "lastVerified": "2026-12-10T21:37:00.998Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
   },
   "bihar_mahila_rojgar": {
-    "lastVerified": "2026-11-02T21:34:39.576Z"
+    "lastVerified": "2026-12-10T21:37:17.758Z"
   },
   "bihar_pms_bc_ebc": {
     "lastVerified": "2026-11-02T21:35:57.997Z",
@@ -3926,5 +3926,35 @@
   },
   "up_bocw_mrityu": {
     "lastVerified": "2026-12-05T21:36:39.731Z"
+  },
+  "jk_jkgss_youth_business": {
+    "lastVerified": "2026-12-10T21:33:43.255Z",
+    "httpStatus": 200,
+    "linkAlive": true,
+    "confidence": 0
+  },
+  "goa_rooftop_solar_subsidy": {
+    "lastVerified": "2026-12-10T21:33:56.813Z",
+    "httpStatus": 200,
+    "linkAlive": true,
+    "confidence": 0
+  },
+  "goa_medical_assistance_cell": {
+    "lastVerified": "2026-12-10T21:34:07.952Z",
+    "httpStatus": 200,
+    "linkAlive": true,
+    "confidence": 0
+  },
+  "odisha_kisan_formerly_kalia": {
+    "lastVerified": "2026-12-10T21:34:20.608Z",
+    "httpStatus": 200,
+    "linkAlive": true,
+    "confidence": 0
+  },
+  "karnataka_arogya_sanjeevini": {
+    "lastVerified": "2026-12-10T21:34:33.099Z",
+    "httpStatus": 200,
+    "linkAlive": true,
+    "confidence": 0
   }
 }
