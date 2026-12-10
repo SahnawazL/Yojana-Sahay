@@ -284,4 +284,21 @@ export const JAMMU_KASHMIR_SCHEMES = [
   },
   // </auto-scheme id="jk_uspy_sssjkl_scholarship">
 
+  // <auto-scheme id="jk_jkgss_youth_business"> added by Scheme Discovery agent on 2026-12-07 · source: https://jkgss.jk.gov.in/
+  {
+    id: "jk_jkgss_youth_business",
+    icon: "💼", color: "#6B21A8", scope: "state", state: "Jammu & Kashmir",
+    ministry: { en: "Mission Youth", hi: "मिशन युवा" },
+    name:    { en: "JKGSS – Youth Business Support Scheme", hi: "जेपीजीएसएस – युवा व्यवसाय समर्थन योजना" },
+    benefit: { en: "Financial assistance for youth to buy small commercial vehicles", hi: "युवा को छोटे वाणिज्यिक वाहनों की खरीद के लिए वित्तीय सहायता" },
+    tag:     { en: "Business", hi: "व्यवसाय" },
+    annual: 0,
+    apply:   { en: "https://jkgss.jk.gov.in/", hi: "https://jkgss.jk.gov.in/" }, applyType: "online",
+    docs:    { en: ["Aadhaar Card"],
+               hi: ["आधार कार्ड"] },
+    autoAdded: "2026-12-07", source: "https://jkgss.jk.gov.in/",
+    match: (a) => a.state === "Jammu & Kashmir" && a.who === "general",
+  },
+  // </auto-scheme id="jk_jkgss_youth_business">
+
 ];
