@@ -332,4 +332,21 @@ export const ODISHA_SCHEMES = [
     match: (a) => a.state === "Odisha" && a.age !== "below18",
   },
 
+  // <auto-scheme id="odisha_kisan_formerly_kalia"> added by Scheme Discovery agent on 2026-12-06 · source: https://www.impriindia.com/insights/kalia-scheme-assessing-odishas-farmer-welfare-programme-and-its-transition-to-cm-kisan-yojana/
+  {
+    id: "odisha_kisan_formerly_kalia",
+    icon: "🌾", color: "#138808", scope: "state", state: "Odisha",
+    ministry: { en: "Department of Agriculture and Farmers’ Empowerment", hi: "कृषि एवं किसान सशक्तिकरण विभाग" },
+    name:    { en: "CM Kisan Yojana (formerly KALIA)", hi: "सीएम किसान योजना (पूर्व में कलिया)" },
+    benefit: { en: "Rs. 4,000 per year for small & marginal farmers; Rs. 12,500 per year for landless households", hi: "छोटे एवं सीमांत किसानों के लिए वार्षिक ₹4,000; भूमि रहित परिवारों के लिए वार्षिक ₹12,500" },
+    tag:     { en: "Income Support", hi: "आय समर्थन" },
+    annual: 4000,
+    apply:   { en: "https://www.impriindia.com/insights/kalia-scheme-assessing-odishas-farmer-welfare-programme-and-its-transition-to-cm-kisan-yojana/", hi: "https://www.impriindia.com/insights/kalia-scheme-assessing-odishas-farmer-welfare-programme-and-its-transition-to-cm-kisan-yojana/" }, applyType: "online",
+    docs:    { en: ["Aadhaar Card"],
+               hi: ["आधार कार्ड"] },
+    autoAdded: "2026-12-06", source: "https://www.impriindia.com/insights/kalia-scheme-assessing-odishas-farmer-welfare-programme-and-its-transition-to-cm-kisan-yojana/",
+    match: (a) => a.state === "Odisha" && ["farmer","general"].includes(a.who) && a.area === "rural",
+  },
+  // </auto-scheme id="odisha_kisan_formerly_kalia">
+
 ];
