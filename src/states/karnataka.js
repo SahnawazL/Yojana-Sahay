@@ -1548,4 +1548,21 @@ export const KARNATAKA_SCHEMES = [
   },
   // </auto-scheme id="karnataka_term_loan_women">
 
+  // <auto-scheme id="karnataka_arogya_sanjeevini"> added by Scheme Discovery agent on 2026-12-03 · source: https://kass.karnataka.gov.in/46/eligibility-of-beneficiaries/en
+  {
+    id: "karnataka_arogya_sanjeevini",
+    icon: "🏥", color: "#0369A1", scope: "state", state: "Karnataka",
+    ministry: { en: "Suvarna Arogya Suraksha Trust", hi: "सुवर्णा आरोग्य सुरक्षा ट्रस्ट" },
+    name:    { en: "Karnataka Arogya Sanjeevini Scheme", hi: "कर्नाटक आरोग्य संजीवनी योजना" },
+    benefit: { en: "Medical benefits for government employees and eligible family members", hi: "सरकारी कर्मचारियों और योग्य परिवार के सदस्यों के लिए चिकित्सा लाभ" },
+    tag:     { en: "Medical", hi: "चिकित्सा" },
+    annual: 0,
+    apply:   { en: "https://kass.karnataka.gov.in/46/eligibility-of-beneficiaries/en", hi: "https://kass.karnataka.gov.in/46/eligibility-of-beneficiaries/en" }, applyType: "online",
+    docs:    { en: ["Aadhaar Card"],
+               hi: ["आधार कार्ड"] },
+    autoAdded: "2026-12-03", source: "https://kass.karnataka.gov.in/46/eligibility-of-beneficiaries/en",
+    match: (a) => a.state === "Karnataka" && a.who === "general" && a.income === "1to3",
+  },
+  // </auto-scheme id="karnataka_arogya_sanjeevini">
+
 ];
