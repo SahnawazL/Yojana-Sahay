@@ -759,4 +759,21 @@ export const TAMIL_NADU_SCHEMES = [
   },
   // </auto-scheme id="tn_annapoorani_super_six">
 
+  // <auto-scheme id="tn_thaimaaman_thanga_mothiram"> added by Scheme Discovery agent on 2026-12-07 · source: https://www.thehindu.com/news/national/tamil-nadu/thai-maman-gold-ring-scheme-what-is-it-how-to-avail/article71518499.ece
+  {
+    id: "tn_thaimaaman_thanga_mothiram",
+    icon: "🏥", color: "#0369A1", scope: "state", state: "Tamil Nadu",
+    ministry: { en: "Tamil Nadu Health Department", hi: "तमिलनाडु स्वास्थ्य विभाग" },
+    name:    { en: "Thaimaaman Thanga Mothiram Thittam", hi: "थैमाॅमैन थांगा मोथिराम थित्ताम" },
+    benefit: { en: "One-gram gold ring for newborn babies", hi: "नवजात शिशुओं के लिए एक ग्राम सोने की अंगूठी" },
+    tag:     { en: "Newborn", hi: "नवजात" },
+    annual: 0,
+    apply:   { en: "https://www.thehindu.com/news/national/tamil-nadu/thai-maman-gold-ring-scheme-what-is-it-how-to-avail/article71518499.ece", hi: "https://www.thehindu.com/news/national/tamil-nadu/thai-maman-gold-ring-scheme-what-is-it-how-to-avail/article71518499.ece" }, applyType: "offline",
+    docs:    { en: ["Aadhaar Card"],
+               hi: ["आधार कार्ड"] },
+    autoAdded: "2026-12-07", source: "https://www.thehindu.com/news/national/tamil-nadu/thai-maman-gold-ring-scheme-what-is-it-how-to-avail/article71518499.ece",
+    match: (a) => a.state === "Tamil Nadu" && a.who === "general" && a.age === "below18",
+  },
+  // </auto-scheme id="tn_thaimaaman_thanga_mothiram">
+
 ];
