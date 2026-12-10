@@ -304,4 +304,38 @@ export const GOA_SCHEMES = [
   },
   // </auto-scheme id="goa_atal_asra">
 
+  // <auto-scheme id="goa_rooftop_solar_subsidy"> added by Scheme Discovery agent on 2026-12-07 · source: https://energy.economictimes.indiatimes.com/news/renewable/goa-govt-launches-scheme-to-offer-up-to-50-subsidy-to-install-grid-connected-solar-rooftop-system/133255235
+  {
+    id: "goa_rooftop_solar_subsidy",
+    icon: "📋", color: "#334155", scope: "state", state: "Goa",
+    ministry: { en: "Ministry of Energy", hi: "ऊर्जा मंत्रालय" },
+    name:    { en: "Goa Rooftop Solar Subsidy Scheme", hi: "गांव रूफटॉप सौर सब्सिडी योजना" },
+    benefit: { en: "Up to 50% subsidy on grid‑connected rooftop solar system", hi: "ग्रिड‑कनेक्टेड रूफटॉप सौर प्रणाली पर 50% तक सब्सिडी" },
+    tag:     { en: "Solar", hi: "सौर" },
+    annual: 0,
+    apply:   { en: "https://energy.economictimes.indiatimes.com/news/renewable/goa-govt-launches-scheme-to-offer-up-to-50-subsidy-to-install-grid-connected-solar-rooftop-system/133255235", hi: "https://energy.economictimes.indiatimes.com/news/renewable/goa-govt-launches-scheme-to-offer-up-to-50-subsidy-to-install-grid-connected-solar-rooftop-system/133255235" }, applyType: "online",
+    docs:    { en: ["Aadhaar Card"],
+               hi: ["आधार कार्ड"] },
+    autoAdded: "2026-12-07", source: "https://energy.economictimes.indiatimes.com/news/renewable/goa-govt-launches-scheme-to-offer-up-to-50-subsidy-to-install-grid-connected-solar-rooftop-system/133255235",
+    match: (a) => a.state === "Goa",
+  },
+  // </auto-scheme id="goa_rooftop_solar_subsidy">
+
+  // <auto-scheme id="goa_medical_assistance_cell"> added by Scheme Discovery agent on 2026-12-07 · source: https://www.thegoan.net/goa-news/govt-launches-medical-aid-scheme-with-rs-2-lakh-cap/155553.html
+  {
+    id: "goa_medical_assistance_cell",
+    icon: "🏥", color: "#0369A1", scope: "state", state: "Goa",
+    ministry: { en: "Department of Planning and Statistics", hi: "योजनाबद्धी व सांख्यिकी विभाग" },
+    name:    { en: "Chief Minister’s Medical Assistance Cell Scheme", hi: "मुख्यमंत्री चिकित्सा सहायता कोश योजना" },
+    benefit: { en: "Up to ₹2 lakh (30% of treatment costs)", hi: "30% उपचार खर्च (अधिकतम ₹2 लाख)" },
+    tag:     { en: "Medical Assistance", hi: "चिकित्सा सहायता" },
+    annual: 200000,
+    apply:   { en: "https://www.thegoan.net/goa-news/govt-launches-medical-aid-scheme-with-rs-2-lakh-cap/155553.html", hi: "https://www.thegoan.net/goa-news/govt-launches-medical-aid-scheme-with-rs-2-lakh-cap/155553.html" }, applyType: "online",
+    docs:    { en: ["Application form","Proof of residence","Medical bills"],
+               hi: ["आवेदन पत्र","निवास प्रमाणपत्र","चिकित्सा बिल"] },
+    autoAdded: "2026-12-07", source: "https://www.thegoan.net/goa-news/govt-launches-medical-aid-scheme-with-rs-2-lakh-cap/155553.html",
+    match: (a) => a.state === "Goa" && a.who === "general",
+  },
+  // </auto-scheme id="goa_medical_assistance_cell">
+
 ];
