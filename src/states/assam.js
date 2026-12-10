@@ -771,4 +771,38 @@ export const ASSAM_SCHEMES = [
   },
   // </auto-scheme id="assam_flight_foreign_language">
 
+  // <auto-scheme id="assam_research_scholar_grant"> added by Scheme Discovery agent on 2026-11-30 · source: https://education.economictimes.indiatimes.com/news/government-policies/assam-govt-announces-rs-25000-financial-assistance-for-research-scholars/126993842
+  {
+    id: "assam_research_scholar_grant",
+    icon: "📋", color: "#334155", scope: "state", state: "Assam",
+    ministry: { en: "Assam Government", hi: "असम सरकार" },
+    name:    { en: "Assam Research Scholar Grant", hi: "असम अनुसंधान विद्वान अनुदान" },
+    benefit: { en: "₹25,000 financial assistance", hi: "₹25,000 वित्तीय सहायता" },
+    tag:     { en: "Research", hi: "अनुसंधान" },
+    annual: 25000,
+    apply:   { en: "https://education.economictimes.indiatimes.com/news/government-policies/assam-govt-announces-rs-25000-financial-assistance-for-research-scholars/126993842", hi: "https://education.economictimes.indiatimes.com/news/government-policies/assam-govt-announces-rs-25000-financial-assistance-for-research-scholars/126993842" }, applyType: "online",
+    docs:    { en: ["Aadhaar Card"],
+               hi: ["आधार कार्ड"] },
+    autoAdded: "2026-11-30", source: "https://education.economictimes.indiatimes.com/news/government-policies/assam-govt-announces-rs-25000-financial-assistance-for-research-scholars/126993842",
+    match: (a) => a.state === "Assam",
+  },
+  // </auto-scheme id="assam_research_scholar_grant">
+
+  // <auto-scheme id="assam_flood_relief_interim"> added by Scheme Discovery agent on 2026-11-30 · source: https://www.aninews.in/news/national/general-news/assam-cm-launches-disbursement-of-rs-15000-interim-flood-relief-for-families-of-four-upper-districts20260803223613/
+  {
+    id: "assam_flood_relief_interim",
+    icon: "📋", color: "#334155", scope: "state", state: "Assam",
+    ministry: { en: "Assam State Government", hi: "असम राज्य सरकार" },
+    name:    { en: "Assam Flood Relief Interim Payment", hi: "असम बाढ़ राहत अंतरिम भुगतान" },
+    benefit: { en: "₹15,000 per family via DBT", hi: "₹15,000 प्रति परिवार डीबीटी के माध्यम से" },
+    tag:     { en: "Flood Relief", hi: "बाढ़ राहत" },
+    annual: 15000,
+    apply:   { en: "https://www.aninews.in/news/national/general-news/assam-cm-launches-disbursement-of-rs-15000-interim-flood-relief-for-families-of-four-upper-districts20260803223613/", hi: "https://www.aninews.in/news/national/general-news/assam-cm-launches-disbursement-of-rs-15000-interim-flood-relief-for-families-of-four-upper-districts20260803223613/" }, applyType: "offline",
+    docs:    { en: ["Aadhaar Card"],
+               hi: ["आधार कार्ड"] },
+    autoAdded: "2026-11-30", source: "https://www.aninews.in/news/national/general-news/assam-cm-launches-disbursement-of-rs-15000-interim-flood-relief-for-families-of-four-upper-districts20260803223613/",
+    match: (a) => a.state === "Assam",
+  },
+  // </auto-scheme id="assam_flood_relief_interim">
+
 ];
