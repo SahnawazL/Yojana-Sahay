@@ -1275,4 +1275,38 @@ export const MAHARASHTRA_SCHEMES = [
   },
   // </auto-scheme id="maha_foreign_scholarship">
 
+  // <auto-scheme id="maha_auto_taxi_drivers"> added by Scheme Discovery agent on 2026-12-09 · source: https://www.deccanchronicle.com/nation/in-other-news/maharashtra-dy-cm-eknath-shinde-launches-welfare-board-for-auto-taxi-drivers-1984779
+  {
+    id: "maha_auto_taxi_drivers",
+    icon: "⚒️", color: "#92400E", scope: "state", state: "Maharashtra",
+    ministry: { en: "Department of Transport", hi: "परिवहन विभाग" },
+    name:    { en: "Maharashtra Auto‑Taxi Drivers Welfare Scheme", hi: "महाराष्ट्र ऑटो‑टैक्सी ड्राइवर कल्याण योजना" },
+    benefit: { en: "₹10,000 honorarium to driver‑owners aged 65+", hi: "65 वर्ष से अधिक आयु के ड्राइवर‑ओनर्स को ₹10,000 सम्मान राशि" },
+    tag:     { en: "Retirement Honour Scheme", hi: "रिटायरमेंट ऑनर शैम" },
+    annual: 10000,
+    apply:   { en: "https://www.deccanchronicle.com/nation/in-other-news/maharashtra-dy-cm-eknath-shinde-launches-welfare-board-for-auto-taxi-drivers-1984779", hi: "https://www.deccanchronicle.com/nation/in-other-news/maharashtra-dy-cm-eknath-shinde-launches-welfare-board-for-auto-taxi-drivers-1984779" }, applyType: "offline",
+    docs:    { en: ["Aadhaar Card"],
+               hi: ["आधार कार्ड"] },
+    autoAdded: "2026-12-09", source: "https://www.deccanchronicle.com/nation/in-other-news/maharashtra-dy-cm-eknath-shinde-launches-welfare-board-for-auto-taxi-drivers-1984779",
+    match: (a) => a.state === "Maharashtra" && a.who === "general" && a.age === "above60",
+  },
+  // </auto-scheme id="maha_auto_taxi_drivers">
+
+  // <auto-scheme id="maha_dharmaveer_anand_dighe"> added by Scheme Discovery agent on 2026-12-05 · source: https://www.deccanchronicle.com/nation/in-other-news/maharashtra-dy-cm-eknath-shinde-launches-welfare-board-for-auto-taxi-drivers-1984779
+  {
+    id: "maha_dharmaveer_anand_dighe",
+    icon: "💼", color: "#6B21A8", scope: "state", state: "Maharashtra",
+    ministry: { en: "Maharashtra State Government", hi: "महाराष्ट्र राज्य सरकार" },
+    name:    { en: "Dharmaveer Anand Dighe Saheb Passenger Transport Driver-Owner Welfare Board", hi: "धर्मवीर आनंद धिगे साहेब पॅसेंजर ट्रांसपोर्ट ड्राइवर-ओनर वेलफेयर बोर्ड" },
+    benefit: { en: "Retirement honourarium ₹10,000 for drivers 65+, life & disability insurance, health assistance, injury aid, ch", hi: "रिटायरमेंट ऑनरारियम ₹10,000 65+ ड्राइवर, जीवन व अपंगत्व विमा, आरोग्य सहाय्य, जखमी मदत, मुलांचे शिष्यवृत्ती (₹5" },
+    tag:     { en: "Driver-Owner Welfare", hi: "ड्राइवर-ओनर वेलफेयर" },
+    annual: 10000,
+    apply:   { en: "https://www.deccanchronicle.com/nation/in-other-news/maharashtra-dy-cm-eknath-shinde-launches-welfare-board-for-auto-taxi-drivers-1984779", hi: "https://www.deccanchronicle.com/nation/in-other-news/maharashtra-dy-cm-eknath-shinde-launches-welfare-board-for-auto-taxi-drivers-1984779" }, applyType: "offline",
+    docs:    { en: ["Aadhaar Card"],
+               hi: ["आधार कार्ड"] },
+    autoAdded: "2026-12-05", source: "https://www.deccanchronicle.com/nation/in-other-news/maharashtra-dy-cm-eknath-shinde-launches-welfare-board-for-auto-taxi-drivers-1984779",
+    match: (a) => a.state === "Maharashtra" && a.who === "business" && a.age === "above60",
+  },
+  // </auto-scheme id="maha_dharmaveer_anand_dighe">
+
 ];
