@@ -201,18 +201,18 @@
     "lastDate": "2026-06-24"
   },
   "bihar_sc_st_udyami": {
-    "lastVerified": "2026-11-02T21:36:10.873Z",
+    "lastVerified": "2026-12-11T21:34:08.293Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0.5,
-    "lastDate": "2026-06-30"
+    "lastDate": "2026-03-23"
   },
   "bihar_yuva_udyami": {
-    "lastVerified": "2026-11-02T21:37:00.848Z",
+    "lastVerified": "2026-12-11T21:34:58.345Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0.5,
-    "lastDate": "2026-06-30"
+    "lastDate": "2026-06-24"
   },
   "bihar_laghu_udyami": {
     "lastVerified": "2026-12-10T21:36:48.237Z",
@@ -223,13 +223,13 @@
     "lastDate": "2026-06-24"
   },
   "bihar_student_credit_card": {
-    "lastVerified": "2026-11-02T21:36:23.140Z",
+    "lastVerified": "2026-12-11T21:34:20.764Z",
     "httpStatus": 200,
     "confidence": 0,
     "linkAlive": true
   },
   "bihar_swayam_bhatta": {
-    "lastVerified": "2026-11-02T21:36:35.748Z",
+    "lastVerified": "2026-12-11T21:34:33.381Z",
     "httpStatus": 200,
     "confidence": 0,
     "linkAlive": true
@@ -265,7 +265,7 @@
     "linkAlive": true
   },
   "bihar_vridhjan_pension": {
-    "lastVerified": "2026-11-02T21:36:48.207Z",
+    "lastVerified": "2026-12-11T21:34:45.582Z",
     "httpStatus": 200,
     "confidence": 0,
     "linkAlive": true
@@ -1450,13 +1450,13 @@
     "confidence": 0
   },
   "cg_dr_khoobasuram_health": {
-    "lastVerified": "2026-11-02T21:37:38.188Z",
+    "lastVerified": "2026-12-11T21:35:35.853Z",
     "linkAlive": true,
     "httpStatus": 200,
     "confidence": 0
   },
   "cg_higher_ed_scholarship": {
-    "lastVerified": "2026-11-03T21:34:06.767Z",
+    "lastVerified": "2026-12-11T21:36:00.867Z",
     "linkAlive": true,
     "httpStatus": 200,
     "confidence": 0
@@ -1468,19 +1468,19 @@
     "linkAlive": true
   },
   "cg_shauchalay_nirman": {
-    "lastVerified": "2026-11-03T21:37:17.174Z",
+    "lastVerified": "2026-12-11T21:37:47.937Z",
     "confidence": 0,
     "httpStatus": 200,
     "linkAlive": true
   },
   "cg_kaushal_vikas": {
-    "lastVerified": "2026-11-03T21:35:07.130Z",
+    "lastVerified": "2026-12-11T21:36:28.839Z",
     "linkAlive": true,
     "httpStatus": 200,
     "confidence": 0
   },
   "cg_labour_card": {
-    "lastVerified": "2026-11-03T21:35:35.326Z",
+    "lastVerified": "2026-12-11T21:36:41.057Z",
     "linkAlive": true,
     "httpStatus": 200,
     "confidence": 0
@@ -1492,25 +1492,25 @@
     "confidence": 0
   },
   "cg_saur_sujala": {
-    "lastVerified": "2026-11-03T21:36:37.601Z",
+    "lastVerified": "2026-12-11T21:37:24.332Z",
     "confidence": 0,
     "httpStatus": 200,
     "linkAlive": true
   },
   "cg_organic_farming": {
-    "lastVerified": "2026-11-03T21:36:12.922Z",
+    "lastVerified": "2026-12-11T21:37:08.032Z",
     "linkAlive": true,
     "httpStatus": 200,
     "confidence": 0
   },
   "cg_drip_sprinkler": {
-    "lastVerified": "2026-11-03T21:34:00.874Z",
+    "lastVerified": "2026-12-11T21:35:48.103Z",
     "linkAlive": true,
     "httpStatus": 200,
     "confidence": 0
   },
   "cg_msme_subsidy": {
-    "lastVerified": "2026-11-03T21:36:10.961Z",
+    "lastVerified": "2026-12-11T21:36:55.001Z",
     "linkAlive": true,
     "httpStatus": 200,
     "confidence": 0
@@ -2502,13 +2502,13 @@
     "confidence": 0
   },
   "cg_dr_khoobasuram": {
-    "lastVerified": "2026-11-02T21:37:28.988Z",
+    "lastVerified": "2026-12-11T21:35:23.387Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
   },
   "cg_mahtari_vandan": {
-    "lastVerified": "2026-11-03T21:35:57.673Z",
+    "lastVerified": "2026-12-11T21:36:42.696Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -3308,7 +3308,7 @@
     "confidence": 0
   },
   "cbse_single_girl": {
-    "lastVerified": "2026-11-02T21:37:12.712Z",
+    "lastVerified": "2026-12-11T21:35:10.533Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -3773,12 +3773,12 @@
     "lastVerified": "2026-12-10T21:37:17.758Z"
   },
   "bihar_pms_bc_ebc": {
-    "lastVerified": "2026-11-02T21:35:57.997Z",
+    "lastVerified": "2026-12-11T21:34:06.923Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 1,
-    "isActive": true,
-    "lastDate": "2026-09-30"
+    "isActive": false,
+    "lastDate": "2026-11-30"
   },
   "cg_jeevan_jyoti_cg": {
     "lastVerified": "2026-11-03T21:34:34.695Z"
@@ -3953,6 +3953,12 @@
   },
   "karnataka_arogya_sanjeevini": {
     "lastVerified": "2026-12-10T21:34:33.099Z",
+    "httpStatus": 200,
+    "linkAlive": true,
+    "confidence": 0
+  },
+  "assam_research_scholar_grant": {
+    "lastVerified": "2026-12-11T21:33:44.294Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
