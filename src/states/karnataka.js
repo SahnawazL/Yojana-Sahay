@@ -1565,4 +1565,21 @@ export const KARNATAKA_SCHEMES = [
   },
   // </auto-scheme id="karnataka_arogya_sanjeevini">
 
+  // <auto-scheme id="karnataka_gelathi"> added by Scheme Discovery agent on 2026-12-11 · source: https://kswdc.karnataka.gov.in/33/gelathi-scheme/en
+  {
+    id: "karnataka_gelathi",
+    icon: "🦽", color: "#4F46E5", scope: "state", state: "Karnataka",
+    ministry: { en: "Karnataka State Women’s Development Corporation", hi: "कर्नाटक राज्य महिला विकास निगम" },
+    name:    { en: "Gelathi Scheme", hi: "गेलाथी योजना" },
+    benefit: { en: "₹2.5 lakh interest‑free loan + ₹2.5 lakh subsidy", hi: "₹2.5 लाख ब्याज‑रहित ऋण + ₹2.5 लाख अनुदान" },
+    tag:     { en: "Acid attack victim", hi: "एसिड अटैक पीड़ित" },
+    annual: 500000,
+    apply:   { en: "https://kswdc.karnataka.gov.in/33/gelathi-scheme/en", hi: "https://kswdc.karnataka.gov.in/33/gelathi-scheme/en" }, applyType: "offline",
+    docs:    { en: ["Residential certificate / Voter ID card / Ration Card","Adhaar linked Bank account","Project report regarding IGA","Unique Disability ID (UDID) Card / FIR / Pension Certificate","Adhaar Card Loan Obtaining and Repayment Agreement attested ","Experience certificate if training obtained"],
+               hi: ["निवास प्रमाणपत्र / मतदाता पहचान पत्र / राशन कार्ड","आधार से जुड़ा बैंक खाता","IGA के संबंध में परियोजना रिपोर्ट","विशिष्ट विकलांगता पहचान कार्ड (UDID) / FIR / पेंशन प्रमाणपत्","आधार कार्ड ऋण प्राप्ति और पुनर्भुगतान समझौता स्टैम्प पेपर पर","प्रशिक्षण प्राप्त होने पर अनुभव प्रमाणपत्र"] },
+    autoAdded: "2026-12-11", source: "https://kswdc.karnataka.gov.in/33/gelathi-scheme/en",
+    match: (a) => a.state === "Karnataka" && a.who === "general" && ["18to35","35to60"].includes(a.age) && (a.disability == null || a.disability !== "none"),
+  },
+  // </auto-scheme id="karnataka_gelathi">
+
 ];
