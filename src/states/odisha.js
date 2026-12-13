@@ -338,7 +338,7 @@ export const ODISHA_SCHEMES = [
     icon: "🌾", color: "#138808", scope: "state", state: "Odisha",
     ministry: { en: "Department of Agriculture and Farmers’ Empowerment", hi: "कृषि एवं किसान सशक्तिकरण विभाग" },
     name:    { en: "CM Kisan Yojana (formerly KALIA)", hi: "सीएम किसान योजना (पूर्व में कलिया)" },
-    benefit: { en: "Rs. 4,000 per year for small & marginal farmers; Rs. 12,500 per year for landless households", hi: "छोटे एवं सीमांत किसानों के लिए वार्षिक ₹4,000; भूमि रहित परिवारों के लिए वार्षिक ₹12,500" },
+    benefit: { en: "Rs. 5,000 per season (Kharif and Rabi) for small and marginal farmers; Rs. 12,500 in 3 instalments for landless agricultural households", hi: "₹5,000 प्रति सीजन (कहरिफ और रबी) छोटे और सीमांत किसानों के लिए; ₹12,500 तीन किस्तों में भूमि रहित कृषि परिवारों के लिए" },
     tag:     { en: "Income Support", hi: "आय समर्थन" },
     annual: 4000,
     apply:   { en: "https://www.impriindia.com/insights/kalia-scheme-assessing-odishas-farmer-welfare-programme-and-its-transition-to-cm-kisan-yojana/", hi: "https://www.impriindia.com/insights/kalia-scheme-assessing-odishas-farmer-welfare-programme-and-its-transition-to-cm-kisan-yojana/" }, applyType: "online",
