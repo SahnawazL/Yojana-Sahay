@@ -776,4 +776,21 @@ export const TAMIL_NADU_SCHEMES = [
   },
   // </auto-scheme id="tn_thaimaaman_thanga_mothiram">
 
+  // <auto-scheme id="tn_elderly_health_insurance"> added by Scheme Discovery agent on 2026-12-10 · source: https://currentaffairs.adda247.com/tamil-nadu-launches-elderly-health-insurance-scheme-for-seniors/
+  {
+    id: "tn_elderly_health_insurance",
+    icon: "🏥", color: "#0369A1", scope: "state", state: "Tamil Nadu",
+    ministry: { en: "Chief Minister’s Office", hi: "मुख्यमंत्री कार्यालय" },
+    name:    { en: "Elderly Health Insurance Scheme for Seniors", hi: "वरिष्ठ नागरिक स्वास्थ्य बीमा योजना" },
+    benefit: { en: "Cashless inpatient treatment for 2,054 procedures", hi: "2,054 प्रक्रियाओं के लिए नकद रहित अस्पताल उपचार" },
+    tag:     { en: "Senior", hi: "वरिष्ठ" },
+    annual: 0,
+    apply:   { en: "https://www.cmchis.tn.gov.in", hi: "https://www.cmchis.tn.gov.in" }, applyType: "online",
+    docs:    { en: ["Family ration card","Aadhaar card","Aadhaar‑linked mobile number"],
+               hi: ["परिवार राशन कार्ड","आधार कार्ड","आधार‑लिंक्ड मोबाइल नंबर"] },
+    autoAdded: "2026-12-10", source: "https://currentaffairs.adda247.com/tamil-nadu-launches-elderly-health-insurance-scheme-for-seniors/",
+    match: (a) => a.state === "Tamil Nadu" && a.who === "senior" && a.age === "above60",
+  },
+  // </auto-scheme id="tn_elderly_health_insurance">
+
 ];
