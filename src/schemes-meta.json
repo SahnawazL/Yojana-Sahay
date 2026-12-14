@@ -1087,7 +1087,7 @@
     "linkAlive": true
   },
   "delhi_old_age_pension": {
-    "lastVerified": "2026-10-08T07:46:44.052Z",
+    "lastVerified": "2026-12-14T21:33:55.481Z",
     "httpStatus": 200,
     "confidence": 0,
     "linkAlive": true
@@ -1099,25 +1099,25 @@
     "linkAlive": true
   },
   "delhi_pm_uday": {
-    "lastVerified": "2026-11-06T21:34:37.346Z",
+    "lastVerified": "2026-12-14T21:34:38.059Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
   },
   "delhi_sc_scholarship": {
-    "lastVerified": "2026-11-06T21:36:20.344Z",
+    "lastVerified": "2026-12-14T21:36:14.741Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
   },
   "delhi_st_scholarship": {
-    "lastVerified": "2026-11-06T21:36:57.613Z",
+    "lastVerified": "2026-12-14T21:36:52.026Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
   },
   "delhi_obc_scholarship": {
-    "lastVerified": "2026-11-06T21:34:09.818Z",
+    "lastVerified": "2026-12-14T21:33:43.485Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -1141,7 +1141,7 @@
     "confidence": 0
   },
   "delhi_pre_matric_sc_st": {
-    "lastVerified": "2026-11-06T21:35:45.804Z",
+    "lastVerified": "2026-12-14T21:35:38.181Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0.49
@@ -1189,13 +1189,13 @@
     "linkAlive": true
   },
   "delhi_svnidhi_vendor": {
-    "lastVerified": "2026-11-06T21:37:41.987Z",
+    "lastVerified": "2026-12-14T21:37:30.941Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
   },
   "delhi_sports_scholarship": {
-    "lastVerified": "2026-11-06T21:36:48.831Z",
+    "lastVerified": "2026-12-14T21:36:41.699Z",
     "confidence": 0
   },
   "delhi_apprenticeship": {
@@ -1223,7 +1223,7 @@
     "confidence": 0
   },
   "delhi_startup_policy": {
-    "lastVerified": "2026-11-06T21:37:23.852Z",
+    "lastVerified": "2026-12-14T21:37:04.449Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -1253,19 +1253,19 @@
     "confidence": 0
   },
   "delhi_sc_premier_institute_award": {
-    "lastVerified": "2026-11-06T21:36:07.516Z",
+    "lastVerified": "2026-12-14T21:36:02.146Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
   },
   "delhi_pm_vishwakarma": {
-    "lastVerified": "2026-11-06T21:34:49.770Z",
+    "lastVerified": "2026-12-14T21:34:50.325Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
   },
   "delhi_sc_prematric": {
-    "lastVerified": "2026-11-06T21:35:55.363Z",
+    "lastVerified": "2026-12-14T21:35:49.732Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -1546,7 +1546,7 @@
     "confidence": 0
   },
   "delhi_svnidhi": {
-    "lastVerified": "2026-11-06T21:37:40.593Z",
+    "lastVerified": "2026-12-14T21:37:29.810Z",
     "confidence": 0,
     "linkAlive": true,
     "httpStatus": 200
@@ -3342,19 +3342,19 @@
     "confidence": 0
   },
   "delhi_pmkvy_skill": {
-    "lastVerified": "2026-11-06T21:35:40.999Z",
+    "lastVerified": "2026-12-14T21:35:35.756Z",
     "confidence": 0,
     "httpStatus": 200,
     "linkAlive": true
   },
   "delhi_pm_sym": {
-    "lastVerified": "2026-11-06T21:34:35.741Z",
+    "lastVerified": "2026-12-14T21:34:36.436Z",
     "confidence": 0,
     "linkAlive": true,
     "httpStatus": 200
   },
   "delhi_pmay_clss": {
-    "lastVerified": "2026-11-06T21:35:02.243Z",
+    "lastVerified": "2026-12-14T21:35:02.775Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -3372,10 +3372,11 @@
     "linkAlive": true
   },
   "delhi_sports_excellence": {
-    "lastVerified": "2026-11-06T21:36:33.319Z",
+    "lastVerified": "2026-12-14T21:36:27.708Z",
     "httpStatus": 200,
     "linkAlive": true,
-    "confidence": 0
+    "confidence": 0.5,
+    "lastDate": "2026-12-16"
   },
   "delhi_denotified_tribes": {
     "confidence": 0,
@@ -3898,7 +3899,7 @@
     "confidence": 0
   },
   "delhi_pink_common_mobility": {
-    "lastVerified": "2026-11-16T21:33:56.970Z",
+    "lastVerified": "2026-12-14T21:34:07.980Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
