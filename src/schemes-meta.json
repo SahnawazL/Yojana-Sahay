@@ -467,7 +467,7 @@
     "confidence": 0
   },
   "e_shram": {
-    "lastVerified": "2026-11-07T21:34:01.247Z",
+    "lastVerified": "2026-12-15T21:34:27.976Z",
     "confidence": 0,
     "httpStatus": 200,
     "linkAlive": true
@@ -622,7 +622,7 @@
     "linkAlive": true
   },
   "free_coaching_sc": {
-    "lastVerified": "2026-11-07T21:34:10.297Z",
+    "lastVerified": "2026-12-15T21:35:04.711Z",
     "httpStatus": 200,
     "confidence": 0,
     "linkAlive": true
@@ -952,7 +952,7 @@
     "confidence": 0
   },
   "goa_housing_board_affordable": {
-    "lastVerified": "2026-11-07T21:34:59.436Z",
+    "lastVerified": "2026-12-15T21:35:43.798Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -1069,7 +1069,7 @@
     "isActive": false
   },
   "delhi_vidhwa_pension": {
-    "lastVerified": "2026-10-08T07:45:25.002Z",
+    "lastVerified": "2026-12-15T21:34:07.494Z",
     "httpStatus": 200,
     "confidence": 0,
     "linkAlive": true
@@ -1081,7 +1081,7 @@
     "confidence": 0
   },
   "delhi_tirth_yatra": {
-    "lastVerified": "2026-10-08T07:46:44.052Z",
+    "lastVerified": "2026-12-15T21:33:42.833Z",
     "httpStatus": 200,
     "confidence": 0,
     "linkAlive": true
@@ -1183,7 +1183,7 @@
     "confidence": 0
   },
   "delhi_transgender_pension": {
-    "lastVerified": "2026-10-08T07:47:55.024Z",
+    "lastVerified": "2026-12-15T21:33:55.216Z",
     "httpStatus": 200,
     "confidence": 0,
     "linkAlive": true
@@ -2626,7 +2626,7 @@
     "confidence": 0
   },
   "gujarat_bocw": {
-    "lastVerified": "2026-11-07T21:36:32.867Z",
+    "lastVerified": "2026-12-15T21:37:11.568Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -2686,7 +2686,7 @@
     "confidence": 0
   },
   "gujarat_beekeeping": {
-    "lastVerified": "2026-11-07T21:36:27.140Z",
+    "lastVerified": "2026-12-15T21:37:10.142Z",
     "confidence": 0,
     "httpStatus": 200,
     "linkAlive": true
@@ -2704,7 +2704,7 @@
     "confidence": 0
   },
   "gujarat_cm_pratibha": {
-    "lastVerified": "2026-11-07T21:36:44.214Z",
+    "lastVerified": "2026-12-15T21:37:24.019Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -2721,7 +2721,7 @@
     "linkAlive": true
   },
   "gujarat_cold_chain": {
-    "lastVerified": "2026-11-07T21:36:54.081Z",
+    "lastVerified": "2026-12-15T21:37:48.826Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -3804,16 +3804,21 @@
     "confidence": 0
   },
   "goa_gagan_bharari_shiksha": {
-    "lastVerified": "2026-11-07T21:34:46.427Z"
-  },
-  "goa_interest_free_education": {
-    "lastVerified": "2026-11-07T21:35:08.166Z"
-  },
-  "goa_post_matric_scholarship": {
-    "lastVerified": "2026-11-07T21:35:13.259Z",
+    "lastVerified": "2026-12-15T21:35:18.551Z",
     "httpStatus": 200,
     "linkAlive": true,
-    "confidence": 0
+    "confidence": 0.49
+  },
+  "goa_interest_free_education": {
+    "lastVerified": "2026-12-15T21:35:57.166Z"
+  },
+  "goa_post_matric_scholarship": {
+    "lastVerified": "2026-12-15T21:36:10.976Z",
+    "httpStatus": 200,
+    "linkAlive": true,
+    "confidence": 1,
+    "isActive": true,
+    "lastDate": "2026-11-30"
   },
   "tn_annapoorani_super_six": {
     "lastVerified": "2026-12-02T21:35:49.657Z",
@@ -3905,7 +3910,7 @@
     "confidence": 0
   },
   "goa_atal_asra": {
-    "lastVerified": "2026-11-16T21:34:10.824Z",
+    "lastVerified": "2026-12-15T21:35:06.855Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -3935,13 +3940,13 @@
     "confidence": 0
   },
   "goa_rooftop_solar_subsidy": {
-    "lastVerified": "2026-12-10T21:33:56.813Z",
+    "lastVerified": "2026-12-15T21:36:24.823Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
   },
   "goa_medical_assistance_cell": {
-    "lastVerified": "2026-12-10T21:34:07.952Z",
+    "lastVerified": "2026-12-15T21:35:59.275Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
