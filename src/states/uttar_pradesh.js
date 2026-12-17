@@ -602,4 +602,39 @@ export const UTTAR_PRADESH_SCHEMES = [
   },
   // </auto-scheme id="up_mahila_samarthya">
 
+  // <auto-scheme id="up_divyangjan_sashaktikaran"> added by Scheme Discovery agent on 2026-12-16 · source: https://www.jagranjosh.com/general-knowledge/up-divyangjan-sashaktikaran-yojana-objective-benefits-eligibility-required-documents-how-to-apply-1820011458-1
+  {
+    id: "up_divyangjan_sashaktikaran",
+    icon: "🦽", color: "#4F46E5", scope: "state", state: "Uttar Pradesh",
+    ministry: { en: "Department of Empowerment of Persons with Disabilities, Ministry of Social Justice and Emp", hi: "सामाजिक न्याय एवं सशक्तिकरण मंत्रालय, दिव्यांगजन सशक्तिकरण विभाग" },
+    name:    { en: "UP Divyangjan Sashaktikaran Yojana 2026", hi: "उप दिव्यांगजन सशक्तिकरण योजना 2026" },
+    benefit: { en: "₹1,000/month pension; free assistive devices; free UP Roadways travel; divyang student scholarship", hi: "₹1,000/माह पेंशन; मुफ्त सहायक उपकरण; मुफ्त यूपी रोडवे यात्रा; दिव्यांग छात्र छात्रवृत्ति" },
+    tag:     { en: "Skill Development", hi: "कौशल विकास" },
+    annual: 12000,
+    apply:   { en: "https://www.jagranjosh.com/general-knowledge/up-divyangjan-sashaktikaran-yojana-objective-benefits-eligibility-required-documents-how-to-apply-1820011458-1", hi: "https://www.jagranjosh.com/general-knowledge/up-divyangjan-sashaktikaran-yojana-objective-benefits-eligibility-required-documents-how-to-apply-1820011458-1" }, applyType: "online",
+    docs:    { en: ["Disability Certificate","Aadhaar Card","Bank Passbook","UP Domicile Certificate","Education Qualification Certificate","Passport-size photograph"],
+               hi: ["दिव्यांगता प्रमाणपत्र","आधार कार्ड","बैंक पासबुक","उप निवास प्रमाणपत्र","शैक्षणिक योग्यता प्रमाणपत्र","पासपोर्ट आकार का फोटो"] },
+    autoAdded: "2026-12-16", source: "https://www.jagranjosh.com/general-knowledge/up-divyangjan-sashaktikaran-yojana-objective-benefits-eligibility-required-documents-how-to-apply-1820011458-1",
+    match: (a) => a.state === "Uttar Pradesh" && a.who === "general" && a.income === "below1" && ["18to35","35to60"].includes(a.age) && ["rural","urban"].includes(a.area) && (a.disability == null || a.disability !== "none"),
+  },
+  // </auto-scheme id="up_divyangjan_sashaktikaran">
+
+  // <auto-scheme id="up_kamal"> added by Scheme Discovery agent on 2026-12-16 · source: https://www.thehindu.com/news/national/uttar-pradesh/yogi-adityanath-launches-cm-kamal-yojana-applications-open-december-15/article71814762.ece
+  {
+    id: "up_kamal",
+    icon: "👩", color: "#BE185D", scope: "state", state: "Uttar Pradesh",
+    ministry: { en: "Uttar Pradesh Government", hi: "उत्तर प्रदेश सरकार" },
+    name:    { en: "CM Kamal Yojana", hi: "सीएम कमल योजना" },
+    benefit: { en: "₹20,000 financial assistance to eligible women", hi: "योग्य महिलाओं को ₹20,000 आर्थिक सहायता" },
+    tag:     { en: "Skill Development", hi: "कौशल विकास" },
+    annual: 20000,
+    apply:   { en: "https://www.thehindu.com/news/national/uttar-pradesh/yogi-adityanath-launches-cm-kamal-yojana-applications-open-december-15/article71814762.ece", hi: "https://www.thehindu.com/news/national/uttar-pradesh/yogi-adityanath-launches-cm-kamal-yojana-applications-open-december-15/article71814762.ece" }, applyType: "online",
+    docs:    { en: ["Aadhaar Card"],
+               hi: ["आधार कार्ड"] },
+    lastDate: "2026-12-25",
+    autoAdded: "2026-12-16", source: "https://www.thehindu.com/news/national/uttar-pradesh/yogi-adityanath-launches-cm-kamal-yojana-applications-open-december-15/article71814762.ece",
+    match: (a) => a.state === "Uttar Pradesh" && a.who === "women",
+  },
+  // </auto-scheme id="up_kamal">
+
 ];
