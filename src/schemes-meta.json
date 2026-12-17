@@ -2542,7 +2542,7 @@
     "confidence": 0
   },
   "gujarat_namo_lakshmi": {
-    "lastVerified": "2026-11-09T21:33:57.287Z",
+    "lastVerified": "2026-12-17T21:34:58.048Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -2566,7 +2566,7 @@
     "confidence": 0
   },
   "gujarat_pandit_dindayal_awas": {
-    "lastVerified": "2026-11-09T21:35:02.023Z",
+    "lastVerified": "2026-12-17T21:35:58.981Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -2578,13 +2578,13 @@
     "confidence": 0
   },
   "gujarat_namo_saraswati": {
-    "lastVerified": "2026-11-09T21:34:09.458Z",
+    "lastVerified": "2026-12-17T21:35:10.839Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
   },
   "gujarat_postmatric_sc": {
-    "lastVerified": "2026-11-09T21:35:23.496Z",
+    "lastVerified": "2026-12-17T21:36:11.396Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -2596,7 +2596,7 @@
     "confidence": 0
   },
   "gujarat_mukhyamantri_apprentice": {
-    "lastVerified": "2026-11-08T21:37:44.878Z",
+    "lastVerified": "2026-12-17T21:34:45.750Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -2614,7 +2614,7 @@
     "confidence": 0
   },
   "gujarat_prematric_sc": {
-    "lastVerified": "2026-11-09T21:35:24.723Z",
+    "lastVerified": "2026-12-17T21:36:14.529Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -2644,7 +2644,7 @@
     "linkAlive": true
   },
   "gujarat_surya_rooftop": {
-    "lastVerified": "2026-11-09T21:36:47.328Z",
+    "lastVerified": "2026-12-17T21:37:43.141Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -2662,7 +2662,7 @@
     "confidence": 0
   },
   "gujarat_minority_scholarship": {
-    "lastVerified": "2026-11-08T21:37:40.125Z",
+    "lastVerified": "2026-12-17T21:34:44.343Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -2710,7 +2710,7 @@
     "confidence": 0
   },
   "gujarat_rte_reimburse": {
-    "lastVerified": "2026-11-09T21:36:09.525Z",
+    "lastVerified": "2026-12-17T21:37:03.925Z",
     "confidence": 0,
     "httpStatus": 503
   },
@@ -3971,5 +3971,18 @@
   },
   "tn_elderly_health_insurance": {
     "lastVerified": "2026-12-13T21:33:44.013Z"
+  },
+  "up_divyangjan_sashaktikaran": {
+    "lastVerified": "2026-12-17T21:33:42.915Z",
+    "httpStatus": 200,
+    "linkAlive": true,
+    "confidence": 0
+  },
+  "up_kamal": {
+    "lastVerified": "2026-12-17T21:33:55.429Z",
+    "httpStatus": 200,
+    "linkAlive": true,
+    "confidence": 1,
+    "isActive": true
   }
 }
