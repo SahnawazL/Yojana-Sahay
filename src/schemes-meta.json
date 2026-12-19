@@ -2733,31 +2733,31 @@
     "confidence": 0
   },
   "haryana_saksham": {
-    "lastVerified": "2026-11-11T21:34:09.518Z",
+    "lastVerified": "2026-12-19T21:35:15.752Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
   },
   "haryana_mmpsy": {
-    "lastVerified": "2026-11-10T21:37:32.735Z",
+    "lastVerified": "2026-12-19T21:34:47.032Z",
     "confidence": 0,
     "httpStatus": 200,
     "linkAlive": true
   },
   "haryana_old_age_allowance": {
-    "lastVerified": "2026-11-10T21:37:37.834Z",
+    "lastVerified": "2026-12-19T21:34:48.261Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
   },
   "haryana_widow_allowance": {
-    "lastVerified": "2026-11-11T21:34:59.252Z",
+    "lastVerified": "2026-12-19T21:36:03.207Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
   },
   "haryana_vivah_shagun": {
-    "lastVerified": "2026-11-11T21:34:47.143Z",
+    "lastVerified": "2026-12-19T21:35:50.985Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -2793,16 +2793,16 @@
     "confidence": 0
   },
   "haryana_meri_fasal": {
-    "lastVerified": "2026-11-10T21:36:53.201Z",
+    "lastVerified": "2026-12-19T21:33:42.736Z",
     "confidence": 0,
     "httpStatus": 200,
     "linkAlive": true
   },
   "haryana_pratibha": {
-    "lastVerified": "2026-11-26T21:33:42.571Z",
+    "lastVerified": "2026-12-19T21:35:01.599Z",
     "httpStatus": 200,
     "linkAlive": true,
-    "confidence": 1,
+    "confidence": 0,
     "isActive": true,
     "lastDate": "2026-11-30"
   },
@@ -2813,7 +2813,7 @@
     "confidence": 0
   },
   "haryana_solar_pump": {
-    "lastVerified": "2026-11-11T21:34:34.765Z",
+    "lastVerified": "2026-12-19T21:35:38.484Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -2831,7 +2831,7 @@
     "httpStatus": 200
   },
   "haryana_micro_irrigation": {
-    "lastVerified": "2026-11-10T21:37:23.665Z",
+    "lastVerified": "2026-12-19T21:34:31.616Z",
     "confidence": 0,
     "linkAlive": true,
     "httpStatus": 200
@@ -2843,7 +2843,7 @@
     "confidence": 0
   },
   "haryana_sc_postmatric": {
-    "lastVerified": "2026-11-11T21:34:27.082Z",
+    "lastVerified": "2026-12-19T21:35:32.636Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -2897,7 +2897,7 @@
     "linkAlive": true
   },
   "hp_disabled_pension": {
-    "lastVerified": "2026-11-11T21:36:12.568Z",
+    "lastVerified": "2026-12-19T21:37:06.305Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -2927,19 +2927,19 @@
     "linkAlive": true
   },
   "hp_e_taxi": {
-    "lastVerified": "2026-11-11T21:36:19.139Z",
+    "lastVerified": "2026-12-19T21:37:13.120Z",
     "httpStatus": 200,
     "confidence": 0,
     "linkAlive": true
   },
   "hp_fasal_bima": {
-    "lastVerified": "2026-11-11T21:37:00.297Z",
+    "lastVerified": "2026-12-19T21:37:52.679Z",
     "confidence": 0,
     "httpStatus": 200,
     "linkAlive": true
   },
   "hp_bocw_welfare": {
-    "lastVerified": "2026-11-11T21:36:05.602Z",
+    "lastVerified": "2026-12-19T21:36:59.447Z",
     "confidence": 0,
     "httpStatus": 200,
     "linkAlive": true
@@ -3842,7 +3842,7 @@
     "confidence": 0
   },
   "hp_apna_parivar_sukhi": {
-    "lastVerified": "2026-11-11T21:35:16.511Z",
+    "lastVerified": "2026-12-19T21:36:15.696Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
