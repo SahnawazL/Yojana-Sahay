@@ -457,7 +457,7 @@
     "linkAlive": true
   },
   "ignwps": {
-    "lastVerified": "2026-11-12T21:37:17.789Z",
+    "lastVerified": "2026-12-21T21:34:49.315Z",
     "httpStatus": 200,
     "confidence": 0,
     "linkAlive": true
@@ -515,7 +515,7 @@
     "linkAlive": true
   },
   "igndps": {
-    "lastVerified": "2026-11-12T21:37:16.288Z",
+    "lastVerified": "2026-12-21T21:34:43.706Z",
     "confidence": 0,
     "httpStatus": 200,
     "linkAlive": true
@@ -1607,11 +1607,11 @@
     "confidence": 0
   },
   "ts_rajiv_yuva_vikasam": {
-    "lastVerified": "2026-12-04T21:34:57.441Z",
+    "lastVerified": "2026-12-21T21:33:58.507Z",
     "confidence": 1,
     "linkAlive": true,
     "httpStatus": 200,
-    "isActive": true,
+    "isActive": false,
     "lastDate": "2026-12-31"
   },
   "odisha_samrudha_krushak": {
@@ -2338,10 +2338,10 @@
     "confidence": 0
   },
   "maha_bandhkam_kamgar": {
-    "lastVerified": "2026-11-20T21:34:07.150Z",
+    "lastVerified": "2026-12-21T21:33:46.212Z",
     "httpStatus": 200,
     "linkAlive": true,
-    "confidence": 1,
+    "confidence": 0,
     "lastDate": "2026-12-31",
     "isActive": true
   },
@@ -2867,7 +2867,7 @@
     "confidence": 0
   },
   "hp_widow_pension": {
-    "lastVerified": "2026-11-12T21:36:39.314Z",
+    "lastVerified": "2026-12-21T21:34:13.210Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -2963,13 +2963,13 @@
     "confidence": 0
   },
   "jharkhand_abua_awas": {
-    "lastVerified": "2026-11-13T21:34:33.767Z",
+    "lastVerified": "2026-12-21T21:35:40.641Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
   },
   "jharkhand_maiya_samman": {
-    "lastVerified": "2026-11-13T21:36:07.491Z",
+    "lastVerified": "2026-12-21T21:36:53.114Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -2981,7 +2981,7 @@
     "confidence": 0
   },
   "jharkhand_abjkay": {
-    "lastVerified": "2026-11-13T21:34:24.718Z",
+    "lastVerified": "2026-12-21T21:35:25.983Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -2993,19 +2993,19 @@
     "confidence": 0
   },
   "jharkhand_jrfry": {
-    "lastVerified": "2026-11-13T21:35:56.571Z",
+    "lastVerified": "2026-12-21T21:36:42.701Z",
     "confidence": 0,
     "linkAlive": true,
     "httpStatus": 200
   },
   "jharkhand_ekalyan_scholarship": {
-    "lastVerified": "2026-11-13T21:34:59.924Z",
+    "lastVerified": "2026-12-21T21:36:03.349Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
   },
   "jharkhand_bocw": {
-    "lastVerified": "2026-11-13T21:34:47.949Z",
+    "lastVerified": "2026-12-21T21:35:51.087Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -3029,7 +3029,7 @@
     "confidence": 0
   },
   "jharkhand_medha_chatravriti": {
-    "lastVerified": "2026-11-13T21:36:49.043Z",
+    "lastVerified": "2026-12-21T21:37:40.314Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -3264,7 +3264,7 @@
     "confidence": 0
   },
   "ishan_uday": {
-    "lastVerified": "2026-11-13T21:34:08.485Z",
+    "lastVerified": "2026-12-21T21:35:13.617Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -3282,7 +3282,7 @@
     "linkAlive": true
   },
   "ig_pg_sgc": {
-    "lastVerified": "2026-11-12T21:36:50.248Z",
+    "lastVerified": "2026-12-21T21:34:23.356Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -3292,7 +3292,7 @@
     "confidence": 0
   },
   "inspire_she": {
-    "lastVerified": "2026-11-12T21:37:32.225Z",
+    "lastVerified": "2026-12-21T21:35:01.031Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -3859,19 +3859,19 @@
     "lastVerified": "2026-11-30T21:34:35.698Z"
   },
   "jharkhand_eklavya": {
-    "lastVerified": "2026-11-13T21:35:14.793Z",
+    "lastVerified": "2026-12-21T21:36:16.070Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
   },
   "jharkhand_gscc": {
-    "lastVerified": "2026-11-13T21:35:53.691Z",
+    "lastVerified": "2026-12-21T21:36:29.093Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
   },
   "jharkhand_marang_gomke": {
-    "lastVerified": "2026-11-13T21:36:47.650Z",
+    "lastVerified": "2026-12-21T21:37:39.185Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
