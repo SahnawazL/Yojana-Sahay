@@ -1723,7 +1723,7 @@
     "confidence": 0
   },
   "jk_kisan_samman": {
-    "lastVerified": "2026-11-14T21:36:53.893Z",
+    "lastVerified": "2026-12-23T21:33:56.607Z",
     "confidence": 0
   },
   "jk_apple_mission": {
@@ -1737,11 +1737,11 @@
     "confidence": 0
   },
   "jk_tejaswini": {
-    "lastVerified": "2026-11-15T21:33:58.406Z",
+    "lastVerified": "2026-12-23T21:35:10.398Z",
     "confidence": 0
   },
   "jk_sehat_health_insurance": {
-    "lastVerified": "2026-11-14T21:37:38.897Z",
+    "lastVerified": "2026-12-23T21:34:43.766Z",
     "confidence": 0
   },
   "jk_himayat": {
@@ -1771,13 +1771,13 @@
     "confidence": 0
   },
   "jk_super75_scholarship": {
-    "lastVerified": "2026-11-15T21:33:43.424Z",
+    "lastVerified": "2026-12-23T21:35:08.275Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
   },
   "jk_post_matric_sc_st": {
-    "lastVerified": "2026-11-14T21:37:35.686Z",
+    "lastVerified": "2026-12-23T21:34:40.536Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0.5,
@@ -1876,7 +1876,7 @@
     "lastDate": "2026-08-15"
   },
   "karnataka_bhagyalakshmi": {
-    "lastVerified": "2026-11-15T21:35:57.992Z",
+    "lastVerified": "2026-12-23T21:37:11.086Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -1910,13 +1910,13 @@
     "confidence": 0
   },
   "karnataka_ashraya": {
-    "lastVerified": "2026-11-15T21:34:46.064Z",
+    "lastVerified": "2026-12-23T21:36:11.958Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
   },
   "karnataka_arogya_karnataka": {
-    "lastVerified": "2026-11-15T21:34:33.765Z",
+    "lastVerified": "2026-12-23T21:35:56.326Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -1987,7 +1987,7 @@
     "confidence": 0
   },
   "karnataka_ambedkar_pre_matric": {
-    "lastVerified": "2026-11-15T21:34:21.338Z",
+    "lastVerified": "2026-12-23T21:35:34.483Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -2069,7 +2069,7 @@
     "confidence": 0
   },
   "karnataka_auto_driver_welfare": {
-    "lastVerified": "2026-11-15T21:35:31.386Z",
+    "lastVerified": "2026-12-23T21:36:57.490Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -2130,7 +2130,7 @@
     "confidence": 0
   },
   "karnataka_cold_storage_subsidy": {
-    "lastVerified": "2026-11-15T21:36:13.735Z",
+    "lastVerified": "2026-12-23T21:37:24.704Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -3848,12 +3848,12 @@
     "confidence": 0
   },
   "jk_uspy_sssjkl_scholarship": {
-    "lastVerified": "2026-11-15T21:34:08.887Z",
+    "lastVerified": "2026-12-23T21:35:21.969Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 1,
     "isActive": true,
-    "lastDate": "2026-10-31"
+    "lastDate": "2026-12-31"
   },
   "raj_balika_protsahan_class": {
     "lastVerified": "2026-11-30T21:34:35.698Z"
@@ -3886,16 +3886,16 @@
     "lastVerified": "2026-12-22T21:36:22.426Z"
   },
   "karnataka_backward_classes_welfare": {
-    "lastVerified": "2026-11-15T21:35:56.750Z",
+    "lastVerified": "2026-12-23T21:36:58.489Z",
     "httpStatus": 200,
     "linkAlive": true,
-    "confidence": 0.49
+    "confidence": 0
   },
   "karnataka_deepika_scholarship": {
-    "lastVerified": "2026-11-15T21:36:49.025Z",
+    "lastVerified": "2026-12-23T21:37:36.140Z",
     "httpStatus": 200,
     "linkAlive": true,
-    "confidence": 0.49
+    "confidence": 0
   },
   "delhi_mahila_samriddhi": {
     "lastVerified": "2026-12-13T21:36:20.238Z",
@@ -3958,7 +3958,7 @@
     "confidence": 0
   },
   "karnataka_arogya_sanjeevini": {
-    "lastVerified": "2026-12-10T21:34:33.099Z",
+    "lastVerified": "2026-12-23T21:35:59.227Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -3979,7 +3979,7 @@
     "confidence": 0
   },
   "up_kamal": {
-    "lastVerified": "2026-12-17T21:33:55.429Z",
+    "lastVerified": "2026-12-23T21:33:42.912Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 1,
