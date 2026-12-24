@@ -793,4 +793,21 @@ export const TAMIL_NADU_SCHEMES = [
   },
   // </auto-scheme id="tn_elderly_health_insurance">
 
+  // <auto-scheme id="tn_gold_ring_newborns"> added by Scheme Discovery agent on 2026-12-21 · source: https://northdesk.in/tamil-nadu-gold-ring-scheme-for-newborns/
+  {
+    id: "tn_gold_ring_newborns",
+    icon: "👶", color: "#EC4899", scope: "state", state: "Tamil Nadu",
+    ministry: { en: "Tamil Nadu Government", hi: "तमिलनाडु सरकार" },
+    name:    { en: "Gold Ring Scheme for Newborns", hi: "गोल्ड रिंग योजना नवजात शिशुओं के लिए" },
+    benefit: { en: "One‑gram 22‑carat gold ring per newborn", hi: "प्रति नवजात शिशु एक ग्राम 22 कैरेट गोल्ड रिंग" },
+    tag:     { en: "Newborn", hi: "नवजात" },
+    annual: 0,
+    apply:   { en: "https://northdesk.in/tamil-nadu-gold-ring-scheme-for-newborns/", hi: "https://northdesk.in/tamil-nadu-gold-ring-scheme-for-newborns/" }, applyType: "offline",
+    docs:    { en: ["Aadhaar Card"],
+               hi: ["आधार कार्ड"] },
+    autoAdded: "2026-12-21", source: "https://northdesk.in/tamil-nadu-gold-ring-scheme-for-newborns/",
+    match: (a) => a.state === "Tamil Nadu" && a.who === "general",
+  },
+  // </auto-scheme id="tn_gold_ring_newborns">
+
 ];
