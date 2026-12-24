@@ -597,4 +597,38 @@ export const BIHAR_SCHEMES = [
   },
   // </auto-scheme id="bihar_bcebc_scholarship">
 
+  // <auto-scheme id="bihar_minority_student_financial"> added by Scheme Discovery agent on 2026-12-23 · source: http://minority.bihar.gov.in/
+  {
+    id: "bihar_minority_student_financial",
+    icon: "📚", color: "#003580", scope: "state", state: "Bihar",
+    ministry: { en: "Minority Welfare Department", hi: "माइनॉरिटी कल्याण विभाग" },
+    name:    { en: "Minority Student Financial Assistance Scheme", hi: "माइनॉरिटी छात्र वित्तीय सहायता योजना" },
+    benefit: { en: "₹1,000 per month per student in minority hostels", hi: "माइनॉरिटी हॉस्टल में रहने वाले छात्रों को ₹1,000 प्रति माह" },
+    tag:     { en: "Hostel Grant", hi: "हॉस्टल अनुदान" },
+    annual: 12000,
+    apply:   { en: "http://minority.bihar.gov.in/", hi: "http://minority.bihar.gov.in/" }, applyType: "online",
+    docs:    { en: ["Aadhaar Card"],
+               hi: ["आधार कार्ड"] },
+    autoAdded: "2026-12-23", source: "http://minority.bihar.gov.in/",
+    match: (a) => a.state === "Bihar" && a.who === "student" && a.educationLevel === "class9to12",
+  },
+  // </auto-scheme id="bihar_minority_student_financial">
+
+  // <auto-scheme id="bihar_sindhu_darshan"> added by Scheme Discovery agent on 2026-12-23 · source: https://www.google.com/goto?url=CAESfQHEIkXXTk3-gxoHdvwAN2CtVM0UsCTmX16c6u5kSXg7EIljK55FWvTDkwjEoWL1Bh0aVp5GidqwJsljM7o8ysN3xPStcFrNu1R2O3xInv95lUgiWjjbVQxqS-ofveCjhEm18lU6AlpYcsySCG5VWdXB333l4jFTJYFpj6uZ&gsessionid=MAZJ_SA3ZWYGu_tdYBbz4UEVLKMw6ZgiIS-yQKfxKavFB5sKr9TvUQ
+  {
+    id: "bihar_sindhu_darshan",
+    icon: "📋", color: "#334155", scope: "state", state: "Bihar",
+    ministry: { en: "Tourism Department, Government of Bihar", hi: "बिहार पर्यटन विभाग" },
+    name:    { en: "Sindhu Darshan Scheme", hi: "सिंधु दर्शन योजना" },
+    benefit: { en: "Reimbursement of 50% of travel expenses up to ₹20,000 per person", hi: "यात्रा खर्च का 50% तक, अधिकतम ₹20,000 प्रति व्यक्ति" },
+    tag:     { en: "Pilgrimage", hi: "यात्रा" },
+    annual: 20000,
+    apply:   { en: "https://www.google.com/goto?url=CAESfQHEIkXXTk3-gxoHdvwAN2CtVM0UsCTmX16c6u5kSXg7EIljK55FWvTDkwjEoWL1Bh0aVp5GidqwJsljM7o8ysN3xPStcFrNu1R2O3xInv95lUgiWjjbVQxqS-ofveCjhEm18lU6AlpYcsySCG5VWdXB333l4jFTJYFpj6uZ&gsessionid=MAZJ_SA3ZWYGu_tdYBbz4UEVLKMw6ZgiIS-yQKfxKavFB5sKr9TvUQ", hi: "https://www.google.com/goto?url=CAESfQHEIkXXTk3-gxoHdvwAN2CtVM0UsCTmX16c6u5kSXg7EIljK55FWvTDkwjEoWL1Bh0aVp5GidqwJsljM7o8ysN3xPStcFrNu1R2O3xInv95lUgiWjjbVQxqS-ofveCjhEm18lU6AlpYcsySCG5VWdXB333l4jFTJYFpj6uZ&gsessionid=MAZJ_SA3ZWYGu_tdYBbz4UEVLKMw6ZgiIS-yQKfxKavFB5sKr9TvUQ" }, applyType: "offline",
+    docs:    { en: ["Aadhaar Card"],
+               hi: ["आधार कार्ड"] },
+    autoAdded: "2026-12-23", source: "https://www.google.com/goto?url=CAESfQHEIkXXTk3-gxoHdvwAN2CtVM0UsCTmX16c6u5kSXg7EIljK55FWvTDkwjEoWL1Bh0aVp5GidqwJsljM7o8ysN3xPStcFrNu1R2O3xInv95lUgiWjjbVQxqS-ofveCjhEm18lU6AlpYcsySCG5VWdXB333l4jFTJYFpj6uZ&gsessionid=MAZJ_SA3ZWYGu_tdYBbz4UEVLKMw6ZgiIS-yQKfxKavFB5sKr9TvUQ",
+    match: (a) => a.state === "Bihar" && a.who === "general",
+  },
+  // </auto-scheme id="bihar_sindhu_darshan">
+
 ];
