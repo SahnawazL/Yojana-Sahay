@@ -664,7 +664,7 @@ export const DELHI_SCHEMES = [
     icon: "⚡", color: "#16A34A", scope: "state", state: "Delhi",
     ministry: { en: "Delhi Transport Dept. / Delhi EV Cell", hi: "दिल्ली परिवहन विभाग / दिल्ली EV सेल" },
     name:    { en: "Delhi EV Policy — Electric Vehicle Purchase Subsidy",   hi: "दिल्ली EV नीति — इलेक्ट्रिक वाहन खरीद सब्सिडी" },
-    benefit: { en: "Up to ₹30,000 subsidy on e-two-wheelers; ₹30,000 on e-autos; ₹1.5 lakh on e-cars; road tax & registration fee waiver", hi: "ई-दोपहिया पर ₹30,000; ई-ऑटो पर ₹30,000; ई-कार पर ₹1.5 लाख सब्सिडी; रोड टैक्स व पंजीकरण शुल्क माफ" },
+    benefit: { en: "Purchase incentive of ₹5,000/kWh of battery capacity for two‑wheelers, up to ₹30,000 per vehicle.", hi: "दो‑पहिया वाहनों के लिए ₹5,000/किलोवाट‑घंटा बैटरी क्षमता पर खरीद प्रोत्साहन, प्रति वाहन अधिकतम ₹30,000 तक।" },
     tag:     { en: "Green Transport", hi: "हरित परिवहन" },
     annual: 30000,
     apply:   { en: "http://ev.delhi.gov.in/brands-dealers", hi: "ev.delhi.gov.in" }, applyType: "online",
