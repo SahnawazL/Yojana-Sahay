@@ -385,4 +385,21 @@ export const ANDHRA_PRADESH_SCHEMES = [
   },
   // </auto-scheme id="ap_housing_all_subsidised">
 
+  // <auto-scheme id="ap_pravasandhra_bharosa_bima"> added by Scheme Discovery agent on 2026-12-22 · source: https://apnrts.ap.gov.in/insurance
+  {
+    id: "ap_pravasandhra_bharosa_bima",
+    icon: "📋", color: "#334155", scope: "state", state: "Andhra Pradesh",
+    ministry: { en: "APNRT Society", hi: "एपीएनआरटी समाज" },
+    name:    { en: "Pravasandhra Bharosa Bima", hi: "प्रवासन्ध्रा भरोसा बीमा" },
+    benefit: { en: "Comprehensive insurance for NRT employees, migrant workers and students", hi: "एनआरटी कर्मचारियों, प्रवासी कामगारों और छात्रों के लिए व्यापक बीमा" },
+    tag:     { en: "Insurance", hi: "बीमा" },
+    annual: 200,
+    apply:   { en: "https://apnrts.ap.gov.in/insurance", hi: "https://apnrts.ap.gov.in/insurance" }, applyType: "offline",
+    docs:    { en: ["Aadhaar Card"],
+               hi: ["आधार कार्ड"] },
+    autoAdded: "2026-12-22", source: "https://apnrts.ap.gov.in/insurance",
+    match: (a) => a.state === "Andhra Pradesh" && a.who === "general",
+  },
+  // </auto-scheme id="ap_pravasandhra_bharosa_bima">
+
 ];
