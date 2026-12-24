@@ -529,7 +529,7 @@ export const JHARKHAND_SCHEMES = [
     ministry: { en: "Jharkhand Higher & Technical Education Dept.", hi: "झारखंड उच्च एवं तकनीकी शिक्षा विभाग" },
     name:    { en: "Guruji Student Credit Card — Education Loan up to ₹15 Lakh (Jharkhand)", hi: "गुरुजी स्टूडेंट क्रेडिट कार्ड — ₹15 लाख तक शिक्षा ऋण (झारखंड)" },
     description: { en: "A cheap education loan for Jharkhand students admitted to good colleges in India — 4% simple interest, no collateral and up to 15 years to repay.", hi: "भारत के अच्छे कॉलेजों में दाखिला पाने वाले झारखंड के छात्रों के लिए सस्ता शिक्षा ऋण — 4% साधारण ब्याज, कोई गिरवी नहीं और चुकाने के लिए 15 साल तक।" },
-    benefit: { en: "Education loan up to ₹15 lakh at 4% simple interest (girls 0.5% less), no collateral or processing fee; repay over up to 15 years, starting a year after the course or job.", hi: "₹15 लाख तक शिक्षा ऋण 4% साधारण ब्याज पर (छात्राओं को 0.5% कम), कोई गिरवी या प्रोसेसिंग फीस नहीं; कोर्स या नौकरी के एक साल बाद से 15 साल तक में चुकाएं।" },
+    benefit: { en: "Interest subsidy of 3%/4% net rate; 4% for those who don’t pay interest during study, 3% for those who do.", hi: "ब्याज सब्सिडी 3%/4% शुद्ध दर; अध्ययन के दौरान ब्याज न देने पर 4%, ब्याज देने पर 3%।" },
     tag:     { en: "Student / Education Loan", hi: "छात्र / शिक्षा ऋण" },
     benefitKind: "other",
     annual: 0,
