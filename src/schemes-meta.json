@@ -829,27 +829,27 @@
     "confidence": 0
   },
   "kerala_merit_scholarship": {
-    "lastVerified": "2026-11-19T14:33:49.303Z",
+    "lastVerified": "2026-12-27T21:35:41.865Z",
     "confidence": 0,
     "linkAlive": true,
     "httpStatus": 200
   },
   "kerala_asap": {
-    "lastVerified": "2026-11-19T14:32:57.157Z",
-    "confidence": 0.5,
+    "lastVerified": "2026-12-27T21:34:32.412Z",
+    "confidence": 0,
     "linkAlive": true,
     "httpStatus": 200,
     "isActive": true,
     "lastDate": "2027-12-31"
   },
   "kerala_unemployment_allowance": {
-    "lastVerified": "2026-11-19T21:34:20.416Z",
+    "lastVerified": "2026-12-27T21:36:58.210Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
   },
   "kerala_startup_mission": {
-    "lastVerified": "2026-11-19T21:33:55.213Z",
+    "lastVerified": "2026-12-27T21:36:33.150Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -861,25 +861,25 @@
     "confidence": 0
   },
   "kerala_cmss_abroad": {
-    "lastVerified": "2026-11-19T14:33:24.751Z",
+    "lastVerified": "2026-12-27T21:35:02.616Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
   },
   "kerala_pratibha_scholarship": {
-    "lastVerified": "2026-11-19T14:34:39.992Z",
+    "lastVerified": "2026-12-27T21:36:08.025Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
   },
   "kerala_norka_pravasi": {
-    "lastVerified": "2026-11-19T14:34:11.982Z",
+    "lastVerified": "2026-12-27T21:35:42.808Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
   },
   "kerala_cm_distress_relief": {
-    "lastVerified": "2026-11-19T14:33:09.096Z",
+    "lastVerified": "2026-12-27T21:34:45.286Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -1749,7 +1749,7 @@
     "confidence": 0
   },
   "ladakh_himayat_skill": {
-    "lastVerified": "2026-11-19T21:34:44.993Z",
+    "lastVerified": "2026-12-27T21:37:22.907Z",
     "linkAlive": true,
     "httpStatus": 200,
     "confidence": 0
@@ -1820,7 +1820,7 @@
     "confidence": 0
   },
   "khelo_india": {
-    "lastVerified": "2026-11-19T21:34:32.638Z",
+    "lastVerified": "2026-12-27T21:37:10.558Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -1946,7 +1946,7 @@
     "confidence": 0
   },
   "karnataka_widow_pension": {
-    "lastVerified": "2026-11-19T14:32:02.903Z",
+    "lastVerified": "2026-12-27T21:34:07.870Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -1981,7 +1981,7 @@
     "confidence": 0
   },
   "karnataka_unorganised_worker": {
-    "lastVerified": "2026-11-19T14:31:36.973Z",
+    "lastVerified": "2026-12-27T21:33:55.261Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -1999,7 +1999,7 @@
     "confidence": 0
   },
   "karnataka_yuva_nidhi": {
-    "lastVerified": "2026-11-19T14:32:44.533Z",
+    "lastVerified": "2026-12-27T21:34:20.655Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -2339,7 +2339,7 @@
     "confidence": 0
   },
   "maha_bandhkam_kamgar": {
-    "lastVerified": "2026-12-21T21:33:46.212Z",
+    "lastVerified": "2026-12-27T21:33:42.383Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0,
@@ -3404,13 +3404,13 @@
     "lastVerified": "2026-11-17T21:36:15.813Z"
   },
   "kerala_prathibha_scholarship": {
-    "lastVerified": "2026-11-19T14:34:24.634Z",
+    "lastVerified": "2026-12-27T21:35:55.560Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0.49
   },
   "ladakh_rewa_upsc_coaching": {
-    "lastVerified": "2026-11-19T21:35:01.499Z",
+    "lastVerified": "2026-12-27T21:37:56.207Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0.49
@@ -3715,13 +3715,13 @@
     "confidence": 0
   },
   "kerala_sthree_suraksha": {
-    "lastVerified": "2026-11-19T21:34:08.496Z",
+    "lastVerified": "2026-12-27T21:36:46.137Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
   },
   "kerala_priyadarshini_free_bus": {
-    "lastVerified": "2026-11-19T21:33:43.679Z",
+    "lastVerified": "2026-12-27T21:36:21.067Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
