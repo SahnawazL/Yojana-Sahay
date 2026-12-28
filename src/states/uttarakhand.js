@@ -300,4 +300,21 @@ export const UTTARAKHAND_SCHEMES = [
   },
   // </auto-scheme id="uk_yuva_bhavishya_nirman">
 
+  // <auto-scheme id="uk_baini_bhuli"> added by Scheme Discovery agent on 2026-12-25 · source: https://www.livemint.com/money/personal-finance/uttarakhands-baini-bhuli-yojana-5-23-lakh-women-to-get-rs-20-000-aid-in-2-instalments-check-who-will-benefit-11795522896531.html
+  {
+    id: "uk_baini_bhuli",
+    icon: "👩", color: "#BE185D", scope: "state", state: "Uttarakhand",
+    ministry: { en: "Uttarakhand Rural Development Ministry", hi: "उत्तराखंड ग्रामीण विकास मंत्रालय" },
+    name:    { en: "Baini-Bhuli Yojana", hi: "बैनी‑भुली योजना" },
+    benefit: { en: "₹20,000 in two instalments to eligible rural women", hi: "पात्र ग्रामीण महिलाओं को ₹20,000 दो किस्तों में" },
+    tag:     { en: "Self-Help Group", hi: "स्व-समर्थन समूह" },
+    annual: 20000,
+    apply:   { en: "https://www.livemint.com/money/personal-finance/uttarakhands-baini-bhuli-yojana-5-23-lakh-women-to-get-rs-20-000-aid-in-2-instalments-check-who-will-benefit-11795522896531.html", hi: "https://www.livemint.com/money/personal-finance/uttarakhands-baini-bhuli-yojana-5-23-lakh-women-to-get-rs-20-000-aid-in-2-instalments-check-who-will-benefit-11795522896531.html" }, applyType: "offline",
+    docs:    { en: ["Aadhaar Card"],
+               hi: ["आधार कार्ड"] },
+    autoAdded: "2026-12-25", source: "https://www.livemint.com/money/personal-finance/uttarakhands-baini-bhuli-yojana-5-23-lakh-women-to-get-rs-20-000-aid-in-2-instalments-check-who-will-benefit-11795522896531.html",
+    match: (a) => a.state === "Uttarakhand" && a.who === "women" && a.area === "rural",
+  },
+  // </auto-scheme id="uk_baini_bhuli">
+
 ];
