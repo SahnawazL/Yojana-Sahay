@@ -1582,4 +1582,21 @@ export const KARNATAKA_SCHEMES = [
   },
   // </auto-scheme id="karnataka_gelathi">
 
+  // <auto-scheme id="karnataka_backward_classes_welfare_2"> added by Scheme Discovery agent on 2026-12-27 · source: https://ssp.karnataka.gov.in/
+  {
+    id: "karnataka_backward_classes_welfare_2",
+    icon: "📚", color: "#003580", scope: "state", state: "Karnataka",
+    ministry: { en: "Department of Social Welfare", hi: "सामाजिक कल्याण विभाग" },
+    name:    { en: "Backward Classes Welfare Department Scholarship Scheme", hi: "पीछड़े वर्ग कल्याण विभाग छात्रवृत्ति योजना" },
+    benefit: { en: "Scholarship for eligible students", hi: "पात्र छात्रों के लिए छात्रवृत्ति" },
+    tag:     { en: "Scholarship", hi: "छात्रवृत्ति" },
+    annual: 0,
+    apply:   { en: "https://ssp.karnataka.gov.in/", hi: "https://ssp.karnataka.gov.in/" }, applyType: "online",
+    docs:    { en: ["Aadhaar Card"],
+               hi: ["आधार कार्ड"] },
+    autoAdded: "2026-12-27", source: "https://ssp.karnataka.gov.in/",
+    match: (a) => a.state === "Karnataka",
+  },
+  // </auto-scheme id="karnataka_backward_classes_welfare_2">
+
 ];
