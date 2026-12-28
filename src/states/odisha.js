@@ -349,4 +349,22 @@ export const ODISHA_SCHEMES = [
   },
   // </auto-scheme id="odisha_kisan_formerly_kalia">
 
+  // <auto-scheme id="odisha_free_textbooks_mid"> added by Scheme Discovery agent on 2026-12-28 · source: https://www.jagranjosh.com/news/odisha-extends-free-textbooks-and-mid-day-meals-to-class-9-and-10-students-186529
+  {
+    id: "odisha_free_textbooks_mid",
+    icon: "📚", color: "#003580", scope: "state", state: "Odisha",
+    ministry: { en: "Odisha Education Department", hi: "ओडिशा शिक्षा विभाग" },
+    name:    { en: "Free Textbooks and Mid‑Day Meals for Class 9‑10", hi: "कक्षा 9‑10 के लिए मुफ्त पाठ्यपुस्तकें और मध्य‑दिन भोजन" },
+    benefit: { en: "Free textbooks and hot mid‑day meals for 8 lakh secondary students", hi: "8 लाख माध्यमिक छात्रों को मुफ्त पाठ्यपुस्तकें और गरम मध्य‑दिन भोजन" },
+    tag:     { en: "Free Textbooks and Mid‑Day Meals", hi: "मुफ्त पाठ्यपुस्तकें और मध्य‑दिन भोजन" },
+    annual: 0,
+    apply:   { en: "https://www.jagranjosh.com/news/odisha-extends-free-textbooks-and-mid-day-meals-to-class-9-and-10-students-186529", hi: "https://www.jagranjosh.com/news/odisha-extends-free-textbooks-and-mid-day-meals-to-class-9-and-10-students-186529" }, applyType: "offline",
+    docs:    { en: ["Aadhaar Card"],
+               hi: ["आधार कार्ड"] },
+    keywords: ["class10"],
+    autoAdded: "2026-12-28", source: "https://www.jagranjosh.com/news/odisha-extends-free-textbooks-and-mid-day-meals-to-class-9-and-10-students-186529",
+    match: (a) => a.state === "Odisha" && a.who === "student" && a.educationLevel === "class9to12",
+  },
+  // </auto-scheme id="odisha_free_textbooks_mid">
+
 ];
