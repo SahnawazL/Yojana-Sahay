@@ -1755,7 +1755,7 @@
     "confidence": 0
   },
   "ladakh_sehat_health_insurance": {
-    "lastVerified": "2026-11-19T21:35:49.947Z",
+    "lastVerified": "2026-12-28T21:34:53.666Z",
     "confidence": 0
   },
   "an_youth_skill_ddet": {
@@ -2197,13 +2197,13 @@
     "confidence": 0
   },
   "maha_annasaheb_patil": {
-    "lastVerified": "2026-11-19T21:37:40.429Z",
+    "lastVerified": "2026-12-28T21:36:18.622Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
   },
   "maha_baliraja_sinchana": {
-    "lastVerified": "2026-11-19T21:38:13.313Z",
+    "lastVerified": "2026-12-28T21:36:45.201Z",
     "confidence": 0
   },
   "maha_rajarshi_shahu": {
@@ -2249,7 +2249,7 @@
     "confidence": 0
   },
   "maha_divyang_pension": {
-    "lastVerified": "2026-11-20T21:34:19.849Z",
+    "lastVerified": "2026-12-28T21:36:59.882Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -2309,7 +2309,7 @@
     "confidence": 0
   },
   "maha_annapurna_lpg": {
-    "lastVerified": "2026-11-19T21:36:54.077Z",
+    "lastVerified": "2026-12-28T21:35:57.725Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -2321,7 +2321,7 @@
     "linkAlive": true
   },
   "maha_ahilyadevi_mahila_startup": {
-    "lastVerified": "2026-11-19T21:36:16.169Z",
+    "lastVerified": "2026-12-28T21:35:20.288Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -2339,7 +2339,7 @@
     "confidence": 0
   },
   "maha_bandhkam_kamgar": {
-    "lastVerified": "2026-12-27T21:33:42.383Z",
+    "lastVerified": "2026-12-28T21:36:46.208Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0,
@@ -2359,7 +2359,7 @@
     "confidence": 0
   },
   "maha_ambedkar_overseas_scholarship": {
-    "lastVerified": "2026-11-19T21:36:43.755Z",
+    "lastVerified": "2026-12-28T21:35:45.472Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -2443,13 +2443,13 @@
     "confidence": 0
   },
   "maha_agri_infra_fund": {
-    "lastVerified": "2026-11-19T21:36:03.772Z",
+    "lastVerified": "2026-12-28T21:35:19.072Z",
     "confidence": 0,
     "httpStatus": 200,
     "linkAlive": true
   },
   "maha_ai_agriculture_policy": {
-    "lastVerified": "2026-11-19T21:36:29.458Z",
+    "lastVerified": "2026-12-28T21:35:32.929Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -2467,13 +2467,13 @@
     "linkAlive": true
   },
   "maha_enam_maharashtra": {
-    "lastVerified": "2026-11-20T21:34:49.391Z",
+    "lastVerified": "2026-12-28T21:37:23.789Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
   },
   "maha_ev_policy_2025": {
-    "lastVerified": "2026-11-20T21:35:01.856Z",
+    "lastVerified": "2026-12-28T21:37:36.651Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -2497,7 +2497,7 @@
     "confidence": 0
   },
   "maha_divyang_rojgar": {
-    "lastVerified": "2026-11-20T21:34:48.385Z",
+    "lastVerified": "2026-12-28T21:37:11.605Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -3060,7 +3060,7 @@
     "confidence": 0
   },
   "ladakh_sc_st_scholarship": {
-    "lastVerified": "2026-11-19T21:35:14.821Z",
+    "lastVerified": "2026-12-28T21:34:08.790Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0.49
@@ -3410,13 +3410,13 @@
     "confidence": 0.49
   },
   "ladakh_rewa_upsc_coaching": {
-    "lastVerified": "2026-12-27T21:37:56.207Z",
+    "lastVerified": "2026-12-28T21:33:55.933Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0.49
   },
   "ladakh_sidco_subsidized_loan": {
-    "lastVerified": "2026-11-19T21:35:51.326Z",
+    "lastVerified": "2026-12-28T21:34:54.885Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0.49
@@ -3992,5 +3992,12 @@
     "linkAlive": true,
     "confidence": 1,
     "isActive": true
+  },
+  "karnataka_backward_classes_welfare_2": {
+    "lastVerified": "2026-12-28T21:33:53.482Z",
+    "httpStatus": 200,
+    "linkAlive": true,
+    "confidence": 1,
+    "lastDate": "2026-12-31"
   }
 }
