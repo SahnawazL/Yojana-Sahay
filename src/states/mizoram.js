@@ -251,4 +251,21 @@ export const MIZORAM_SCHEMES = [
   },
   // </auto-scheme id="mizoram_mbocwwb_skill_development">
 
+  // <auto-scheme id="mizoram_awas_rural_pmay"> added by Scheme Discovery agent on 2026-12-29 · source: https://rd.mizoram.gov.in/page/pmay-g
+  {
+    id: "mizoram_awas_rural_pmay",
+    icon: "🏠", color: "#0F766E", scope: "state", state: "Mizoram",
+    ministry: { en: "Ministry of Rural Development", hi: "ग्रामीण विकास मंत्रालय" },
+    name:    { en: "Pradhan Mantri Awas Yojana – Rural (PMAY-G)", hi: "प्रधानमंत्री आवास योजना – ग्रामीण (PMAY-G)" },
+    benefit: { en: "₹1,30,000 per unit for pucca house", hi: "प्रति इकाई ₹1,30,000 की सहायता" },
+    tag:     { en: "Housing for All", hi: "सभी के लिए आवास" },
+    annual: 130000,
+    apply:   { en: "https://rd.mizoram.gov.in/page/pmay-g", hi: "https://rd.mizoram.gov.in/page/pmay-g" }, applyType: "online",
+    docs:    { en: ["Application Form","Eligibility Criteria"],
+               hi: ["आवेदन पत्र","पात्रता मानदंड"] },
+    autoAdded: "2026-12-29", source: "https://rd.mizoram.gov.in/page/pmay-g",
+    match: (a) => a.state === "Mizoram" && a.who === "general" && a.house === "kutcha" && ["sc","st"].includes(a.caste),
+  },
+  // </auto-scheme id="mizoram_awas_rural_pmay">
+
 ];
