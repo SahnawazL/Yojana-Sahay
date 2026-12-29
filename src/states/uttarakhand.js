@@ -317,4 +317,21 @@ export const UTTARAKHAND_SCHEMES = [
   },
   // </auto-scheme id="uk_baini_bhuli">
 
+  // <auto-scheme id="uk_kishori_balika"> added by Scheme Discovery agent on 2026-12-29 · source: https://web.umang.gov.in/landing/scheme/detail/kbyuk.html
+  {
+    id: "uk_kishori_balika",
+    icon: "👩", color: "#BE185D", scope: "state", state: "Uttarakhand",
+    ministry: { en: "Department of Women Empowerment & Child Development, Government of Uttarakhand", hi: "विभाग महिला सशक्तीकरण एवं बाल विकास, सरकार उत्तराखंड" },
+    name:    { en: "Kishori Balika Yojana", hi: "किशोरी बालिका योजना" },
+    benefit: { en: "Supplementary nutrition (fortified rice and wheat) for 300 days a year", hi: "300 दिन प्रति वर्ष फोर्टिफाइड चावल और गेहूं का पोषण" },
+    tag:     { en: "Nutrition", hi: "पोषण" },
+    annual: 0,
+    apply:   { en: "https://web.umang.gov.in/landing/scheme/detail/kbyuk.html", hi: "https://web.umang.gov.in/landing/scheme/detail/kbyuk.html" }, applyType: "offline",
+    docs:    { en: ["Aadhaar Card","Birth Certificate"],
+               hi: ["आधार कार्ड","जन्म प्रमाणपत्र"] },
+    autoAdded: "2026-12-29", source: "https://web.umang.gov.in/landing/scheme/detail/kbyuk.html",
+    match: (a) => a.state === "Uttarakhand" && a.who === "women",
+  },
+  // </auto-scheme id="uk_kishori_balika">
+
 ];
