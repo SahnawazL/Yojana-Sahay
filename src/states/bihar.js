@@ -631,4 +631,21 @@ export const BIHAR_SCHEMES = [
   },
   // </auto-scheme id="bihar_sindhu_darshan">
 
+  // <auto-scheme id="bihar_alpsankhyak_chhatravas_anudan"> added by Scheme Discovery agent on 2026-12-29 · source: http://minority.bihar.gov.in/
+  {
+    id: "bihar_alpsankhyak_chhatravas_anudan",
+    icon: "📚", color: "#003580", scope: "state", state: "Bihar",
+    ministry: { en: "Minority Welfare Department", hi: "माइनॉरिटी वेलफेयर डिपार्टमेंट" },
+    name:    { en: "Mukhyamantri Alpsankhyak Chhatravas Anudan Yojana", hi: "मुख्यमंत्री अल्पसंख्यक छात्रवास अनुदान योजना" },
+    benefit: { en: "₹1,000 per month stipend for minority students in hostels", hi: "मिनिमम 1,000 रुपये प्रति माह छात्रवास अनुदान" },
+    tag:     { en: "Hostel stipend", hi: "छात्रवास अनुदान" },
+    annual: 12000,
+    apply:   { en: "http://minority.bihar.gov.in/", hi: "http://minority.bihar.gov.in/" }, applyType: "online",
+    docs:    { en: ["Hostel Admission Portal"],
+               hi: ["छात्रवास प्रवेश पोर्टल"] },
+    autoAdded: "2026-12-29", source: "http://minority.bihar.gov.in/",
+    match: (a) => a.state === "Bihar" && a.who === "student" && ["class9to12","undergrad"].includes(a.educationLevel),
+  },
+  // </auto-scheme id="bihar_alpsankhyak_chhatravas_anudan">
+
 ];
