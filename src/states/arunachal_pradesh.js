@@ -250,4 +250,21 @@ export const ARUNACHAL_PRADESH_SCHEMES = [
   },
   // </auto-scheme id="arunachal_atma_nirbhar_krishi">
 
+  // <auto-scheme id="arunachal_mukhya_shramik_kalyan"> added by Scheme Discovery agent on 2026-12-29 · source: https://www.gktoday.in/mukhya-mantri-shramik-kalyan-yojana/
+  {
+    id: "arunachal_mukhya_shramik_kalyan",
+    icon: "⚒️", color: "#92400E", scope: "state", state: "Arunachal Pradesh",
+    ministry: { en: "Arunachal Pradesh Ministry of Labour", hi: "अरुणाचल प्रदेश श्रम विभाग" },
+    name:    { en: "Mukhya Mantri Shramik Kalyan Yojana", hi: "मुख्य मंत्री श्रमिक कल्याण योजना" },
+    benefit: { en: "Enhanced maternity, death, accident, funeral, medical benefits and sports incentives for workers' children", hi: "कर्मचारियों के लिए मातृत्व, मृत्यु, दुर्घटना, दफन, चिकित्सा लाभ और बच्चों के लिए खेल प्रोत्साहन" },
+    tag:     { en: "Worker welfare", hi: "कर्मचारी कल्याण" },
+    annual: 0,
+    apply:   { en: "https://www.gktoday.in/mukhya-mantri-shramik-kalyan-yojana/", hi: "https://www.gktoday.in/mukhya-mantri-shramik-kalyan-yojana/" }, applyType: "offline",
+    docs:    { en: ["Aadhaar Card"],
+               hi: ["आधार कार्ड"] },
+    autoAdded: "2026-12-29", source: "https://www.gktoday.in/mukhya-mantri-shramik-kalyan-yojana/",
+    match: (a) => a.state === "Arunachal Pradesh" && a.who === "general",
+  },
+  // </auto-scheme id="arunachal_mukhya_shramik_kalyan">
+
 ];
