@@ -1309,4 +1309,21 @@ export const MAHARASHTRA_SCHEMES = [
   },
   // </auto-scheme id="maha_dharmaveer_anand_dighe">
 
+  // <auto-scheme id="maha_women_farmer_empowerment"> added by Scheme Discovery agent on 2026-12-29 · source: https://mahakrushi.maharashtra.gov.in/mahila-shetkari-service
+  {
+    id: "maha_women_farmer_empowerment",
+    icon: "👩", color: "#BE185D", scope: "state", state: "Maharashtra",
+    ministry: { en: "Department of Agriculture, Government of Maharashtra", hi: "कृषी विभाग, महाराष्ट्र शासन" },
+    name:    { en: "Maharashtra Women Farmer Empowerment Scheme", hi: "महिला शेतकरी सशक्तीकरण योजना" },
+    benefit: { en: "Woman Farmer Certificate enabling access to credit, insurance, training", hi: "महिला शेतकरी प्रमाणपत्र ज्यामुळे कर्ज, विमा, प्रशिक्षण इत्यादी लाभ मिळतात" },
+    tag:     { en: "Certificate / Identity", hi: "प्रमाणपत्र / ओळख" },
+    annual: 0,
+    apply:   { en: "https://mahakrushi.maharashtra.gov.in/mahila-shetkari-service", hi: "https://mahakrushi.maharashtra.gov.in/mahila-shetkari-service" }, applyType: "online",
+    docs:    { en: ["Application Form","Eligibility Criteria"],
+               hi: ["अर्ज फॉर्म","पात्रता निकष"] },
+    autoAdded: "2026-12-29", source: "https://mahakrushi.maharashtra.gov.in/mahila-shetkari-service",
+    match: (a) => a.state === "Maharashtra" && a.who === "women" && ["18to35","35to60"].includes(a.age),
+  },
+  // </auto-scheme id="maha_women_farmer_empowerment">
+
 ];
