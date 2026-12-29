@@ -2179,7 +2179,7 @@
     "confidence": 0
   },
   "maha_health": {
-    "lastVerified": "2026-11-20T21:36:09.668Z",
+    "lastVerified": "2026-12-29T21:36:25.981Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -2219,7 +2219,7 @@
     "confidence": 0.49
   },
   "maha_gharkul": {
-    "lastVerified": "2026-11-20T21:35:59.121Z",
+    "lastVerified": "2026-12-29T21:36:10.576Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -2285,7 +2285,7 @@
     "confidence": 0
   },
   "maha_karjmafi_2026": {
-    "lastVerified": "2026-11-20T21:36:17.265Z",
+    "lastVerified": "2026-12-29T21:36:35.470Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -2327,7 +2327,7 @@
     "confidence": 0
   },
   "maha_gems_jewellery_skill": {
-    "lastVerified": "2026-11-20T21:35:39.942Z",
+    "lastVerified": "2026-12-29T21:35:57.675Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -2371,7 +2371,7 @@
     "confidence": 0
   },
   "maha_kukut_palan_karj": {
-    "lastVerified": "2026-11-20T21:36:42.920Z",
+    "lastVerified": "2026-12-29T21:37:00.166Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -2425,7 +2425,7 @@
     "confidence": 0
   },
   "maha_lek_ladki": {
-    "lastVerified": "2026-11-20T21:37:10.683Z",
+    "lastVerified": "2026-12-29T21:37:25.315Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -2437,7 +2437,7 @@
     "confidence": 0
   },
   "maha_madhmakhi_palan": {
-    "lastVerified": "2026-11-20T21:37:22.505Z",
+    "lastVerified": "2026-12-29T21:37:37.904Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -2455,7 +2455,7 @@
     "confidence": 0
   },
   "maha_ladka_bhau": {
-    "lastVerified": "2026-11-20T21:37:08.558Z",
+    "lastVerified": "2026-12-29T21:37:13.020Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -2467,19 +2467,19 @@
     "linkAlive": true
   },
   "maha_enam_maharashtra": {
-    "lastVerified": "2026-12-28T21:37:23.789Z",
+    "lastVerified": "2026-12-29T21:35:07.393Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
   },
   "maha_ev_policy_2025": {
-    "lastVerified": "2026-12-28T21:37:36.651Z",
+    "lastVerified": "2026-12-29T21:35:20.094Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
   },
   "maha_krishi_yantra_subsidy": {
-    "lastVerified": "2026-11-20T21:36:30.158Z",
+    "lastVerified": "2026-12-29T21:36:47.983Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -2491,7 +2491,7 @@
     "linkAlive": true
   },
   "maha_fpo_support": {
-    "lastVerified": "2026-11-20T21:35:27.079Z",
+    "lastVerified": "2026-12-29T21:35:44.779Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -3792,10 +3792,10 @@
     "confidence": 0
   },
   "maha_foreign_scholarship": {
-    "lastVerified": "2026-11-20T21:35:14.724Z",
+    "lastVerified": "2026-12-29T21:35:33.533Z",
     "httpStatus": 200,
     "linkAlive": true,
-    "confidence": 0.5,
+    "confidence": 0,
     "lastDate": "2026-07-27"
   },
   "ts_indiramma_minority_mahila": {
@@ -3849,7 +3849,7 @@
     "confidence": 0
   },
   "jk_uspy_sssjkl_scholarship": {
-    "lastVerified": "2026-12-23T21:35:21.969Z",
+    "lastVerified": "2026-12-29T21:33:43.302Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 1,
@@ -3999,5 +3999,26 @@
     "linkAlive": true,
     "confidence": 1,
     "lastDate": "2026-12-31"
+  },
+  "bihar_alpsankhyak_chhatravas_anudan": {
+    "lastVerified": "2026-12-29T21:33:55.468Z",
+    "httpStatus": 200,
+    "linkAlive": true,
+    "confidence": 0
+  },
+  "mizoram_awas_rural_pmay": {
+    "lastVerified": "2026-12-29T21:34:08.092Z",
+    "httpStatus": 200,
+    "linkAlive": true,
+    "confidence": 0
+  },
+  "raj_upper_matric_scholarship": {
+    "lastVerified": "2026-12-29T21:34:53.985Z"
+  },
+  "maha_women_farmer_empowerment": {
+    "lastVerified": "2026-12-29T21:34:55.404Z",
+    "httpStatus": 200,
+    "linkAlive": true,
+    "confidence": 0
   }
 }
