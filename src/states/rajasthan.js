@@ -787,4 +787,21 @@ export const RAJASTHAN_SCHEMES = [
   },
   // </auto-scheme id="raj_gargi_puruskar">
 
+  // <auto-scheme id="raj_upper_matric_scholarship"> added by Scheme Discovery agent on 2026-12-29 · source: https://sjmsnew.rajasthan.gov.in/scholarship/
+  {
+    id: "raj_upper_matric_scholarship",
+    icon: "📚", color: "#003580", scope: "state", state: "Rajasthan",
+    ministry: { en: "Social Justice and Empowerment Department", hi: "सामाजिक न्याय एवं अधिकारिता विभाग" },
+    name:    { en: "Upper Matric Scholarship", hi: "उत्तर मैट्रिक छात्रवृत्ति" },
+    benefit: { en: "Scholarship for upper matric students", hi: "उच्च माध्यमिक छात्रों के लिए छात्रवृत्ति" },
+    tag:     { en: "Upper Matric", hi: "उच्च माध्यमिक" },
+    annual: 0,
+    apply:   { en: "https://sjmsnew.rajasthan.gov.in/scholarship/", hi: "https://sjmsnew.rajasthan.gov.in/scholarship/" }, applyType: "online",
+    docs:    { en: ["Application Form","Eligibility Criteria"],
+               hi: ["आवेदन पत्र","पात्रता मानदंड"] },
+    autoAdded: "2026-12-29", source: "https://sjmsnew.rajasthan.gov.in/scholarship/",
+    match: (a) => a.state === "Rajasthan" && ["sc","st","obc"].includes(a.caste),
+  },
+  // </auto-scheme id="raj_upper_matric_scholarship">
+
 ];
