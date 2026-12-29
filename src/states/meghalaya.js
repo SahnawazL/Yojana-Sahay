@@ -218,4 +218,38 @@ export const MEGHALAYA_SCHEMES = [
   //   match: (a) => a.state === "Meghalaya",
   // },
 
+  // <auto-scheme id="meghalaya_financial_assistance_disabled"> added by Scheme Discovery agent on 2026-12-29 · source: https://meghalaya.gov.in/schemes/content/15648
+  {
+    id: "meghalaya_financial_assistance_disabled",
+    icon: "🦽", color: "#4F46E5", scope: "state", state: "Meghalaya",
+    ministry: { en: "Social Welfare Department", hi: "सामाजिक कल्याण विभाग" },
+    name:    { en: "Financial Assistance to Disabled Students", hi: "विकलांग छात्रों के लिए वित्तीय सहायता" },
+    benefit: { en: "Cash for uniform, books, conveyance, unemployment allowance", hi: "नकद सहायता: यूनिफ़ॉर्म, पुस्तक, परिवहन, बेरोज़गारी भत्ता" },
+    tag:     { en: "Student", hi: "छात्र" },
+    annual: 0,
+    apply:   { en: "https://meghalaya.gov.in/schemes/content/15648", hi: "https://meghalaya.gov.in/schemes/content/15648" }, applyType: "offline",
+    docs:    { en: ["Aadhaar Card"],
+               hi: ["आधार कार्ड"] },
+    autoAdded: "2026-12-29", source: "https://meghalaya.gov.in/schemes/content/15648",
+    match: (a) => a.state === "Meghalaya" && (a.disability == null || a.disability !== "none"),
+  },
+  // </auto-scheme id="meghalaya_financial_assistance_disabled">
+
+  // <auto-scheme id="meghalaya_implementation_allied_department"> added by Scheme Discovery agent on 2026-12-29 · source: https://megscpwd.gov.in/implementation-scheme.html
+  {
+    id: "meghalaya_implementation_allied_department",
+    icon: "📚", color: "#003580", scope: "state", state: "Meghalaya",
+    ministry: { en: "Social Welfare Department", hi: "सामाजिक कल्याण विभाग" },
+    name:    { en: "Implementation of Schemes by Allied Departments (Disability)", hi: "विकलांगों के लिए सहायक विभागों द्वारा योजनाओं का कार्यान्वयन" },
+    benefit: { en: "Scholarship for students with disabilities up to university level", hi: "विकलांग छात्रों के लिए विश्वविद्यालय स्तर तक छात्रवृत्ति" },
+    tag:     { en: "Scholarship", hi: "छात्रवृत्ति" },
+    annual: 12000,
+    apply:   { en: "https://megscpwd.gov.in/implementation-scheme.html", hi: "https://megscpwd.gov.in/implementation-scheme.html" }, applyType: "offline",
+    docs:    { en: ["Scholarship application form"],
+               hi: ["छात्रवृत्ति आवेदन फॉर्म"] },
+    autoAdded: "2026-12-29", source: "https://megscpwd.gov.in/implementation-scheme.html",
+    match: (a) => a.state === "Meghalaya" && a.who === "student" && ["class9to12","undergrad"].includes(a.educationLevel) && (a.disability == null || a.disability !== "none"),
+  },
+  // </auto-scheme id="meghalaya_implementation_allied_department">
+
 ];
