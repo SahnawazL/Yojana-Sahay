@@ -2191,7 +2191,7 @@
     "confidence": 0
   },
   "maha_majhi_ladki_bahin": {
-    "lastVerified": "2026-11-21T21:33:43.328Z",
+    "lastVerified": "2026-12-30T21:33:55.058Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -2207,7 +2207,7 @@
     "confidence": 0
   },
   "maha_rajarshi_shahu": {
-    "lastVerified": "2026-11-21T21:36:49.066Z",
+    "lastVerified": "2026-12-30T21:37:02.694Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -2225,7 +2225,7 @@
     "confidence": 0
   },
   "maha_sanjay_gandhi": {
-    "lastVerified": "2026-11-21T21:37:14.745Z",
+    "lastVerified": "2026-12-30T21:37:24.840Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -2261,25 +2261,25 @@
     "confidence": 0
   },
   "maha_nanaji_deshmukh": {
-    "lastVerified": "2026-11-21T21:35:25.735Z",
+    "lastVerified": "2026-12-30T21:35:35.564Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
   },
   "maha_pmay_slum": {
-    "lastVerified": "2026-11-21T21:36:24.404Z",
+    "lastVerified": "2026-12-30T21:36:34.505Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
   },
   "maha_rojgar_hami": {
-    "lastVerified": "2026-11-21T21:37:07.289Z",
+    "lastVerified": "2026-12-30T21:37:12.021Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
   },
   "maha_minority_scholarship": {
-    "lastVerified": "2026-11-21T21:34:21.051Z",
+    "lastVerified": "2026-12-30T21:34:33.946Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -2291,13 +2291,14 @@
     "confidence": 0
   },
   "maha_namo_shetkari": {
-    "lastVerified": "2026-11-21T21:35:19.843Z",
-    "confidence": 0,
+    "lastVerified": "2026-12-30T21:35:33.778Z",
+    "confidence": 0.5,
     "httpStatus": 200,
-    "linkAlive": true
+    "linkAlive": true,
+    "lastDate": "2026-12-31"
   },
   "maha_magel_tyala_solar_pump": {
-    "lastVerified": "2026-11-20T21:37:42.010Z",
+    "lastVerified": "2026-12-30T21:33:42.664Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -2315,7 +2316,7 @@
     "confidence": 0
   },
   "maha_one_rupee_fasal_bima": {
-    "lastVerified": "2026-11-21T21:35:48.939Z",
+    "lastVerified": "2026-12-30T21:36:08.280Z",
     "confidence": 0,
     "httpStatus": 200,
     "linkAlive": true
@@ -2333,7 +2334,7 @@
     "confidence": 0
   },
   "maha_mukhyamantri_saur_krishi_vahini": {
-    "lastVerified": "2026-11-21T21:34:45.860Z",
+    "lastVerified": "2026-12-30T21:34:59.632Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -2347,13 +2348,13 @@
     "isActive": true
   },
   "maha_matsya_vikas": {
-    "lastVerified": "2026-11-21T21:34:00.449Z",
+    "lastVerified": "2026-12-30T21:34:15.060Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
   },
   "maha_mazi_kanya_bhagyashree": {
-    "lastVerified": "2026-11-21T21:34:08.458Z",
+    "lastVerified": "2026-12-30T21:34:20.248Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -2383,13 +2384,13 @@
     "confidence": 0
   },
   "maha_pm_svanidhi": {
-    "lastVerified": "2026-11-21T21:36:11.918Z",
+    "lastVerified": "2026-12-30T21:36:22.302Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0.49
   },
   "maha_sant_savata_mali_horticulture": {
-    "lastVerified": "2026-11-21T21:37:27.137Z",
+    "lastVerified": "2026-12-30T21:37:37.359Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -2413,7 +2414,7 @@
     "linkAlive": true
   },
   "maha_mukhyamantri_udyojak": {
-    "lastVerified": "2026-11-21T21:34:58.300Z",
+    "lastVerified": "2026-12-30T21:35:10.281Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -2431,7 +2432,7 @@
     "confidence": 0
   },
   "maha_mjpjay": {
-    "lastVerified": "2026-11-21T21:34:33.743Z",
+    "lastVerified": "2026-12-30T21:34:45.960Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -2461,7 +2462,7 @@
     "confidence": 0
   },
   "maha_pm_shram_yogi": {
-    "lastVerified": "2026-11-21T21:36:10.392Z",
+    "lastVerified": "2026-12-30T21:36:15.011Z",
     "confidence": 0,
     "httpStatus": 200,
     "linkAlive": true
@@ -2485,7 +2486,7 @@
     "confidence": 0
   },
   "maha_pmay_urban_2": {
-    "lastVerified": "2026-11-21T21:36:47.118Z",
+    "lastVerified": "2026-12-30T21:36:54.810Z",
     "confidence": 0,
     "httpStatus": 200,
     "linkAlive": true
