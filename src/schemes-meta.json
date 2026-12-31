@@ -616,7 +616,7 @@
     "linkAlive": true
   },
   "mcm_minority": {
-    "lastVerified": "2026-11-22T21:37:21.685Z",
+    "lastVerified": "2026-12-31T21:37:34.605Z",
     "httpStatus": 200,
     "confidence": 0,
     "linkAlive": true
@@ -1633,25 +1633,25 @@
     "confidence": 0
   },
   "manipur_cm_kisan_samman": {
-    "lastVerified": "2026-11-22T21:36:54.947Z",
+    "lastVerified": "2026-12-31T21:37:06.851Z",
     "confidence": 0,
     "httpStatus": 200,
     "linkAlive": true
   },
   "manipur_cm_health_insurance": {
-    "lastVerified": "2026-11-22T21:36:34.428Z",
+    "lastVerified": "2026-12-31T21:36:44.591Z",
     "linkAlive": true,
     "httpStatus": 200,
     "confidence": 0
   },
   "manipur_cm_scholarship": {
-    "lastVerified": "2026-11-22T21:37:02.686Z",
+    "lastVerified": "2026-12-31T21:37:09.744Z",
     "linkAlive": true,
     "httpStatus": 200,
     "confidence": 0
   },
   "manipur_startup_manipur": {
-    "lastVerified": "2026-11-22T21:37:08.956Z",
+    "lastVerified": "2026-12-31T21:37:24.812Z",
     "linkAlive": true,
     "httpStatus": 200,
     "confidence": 0
@@ -2185,7 +2185,7 @@
     "confidence": 0
   },
   "maha_shetkari": {
-    "lastVerified": "2026-11-21T21:37:39.703Z",
+    "lastVerified": "2026-12-31T21:33:43.229Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -2213,10 +2213,10 @@
     "confidence": 0
   },
   "maha_swadhar_gruh": {
-    "lastVerified": "2026-11-22T21:34:45.702Z",
+    "lastVerified": "2026-12-31T21:35:04.849Z",
     "httpStatus": 200,
     "linkAlive": true,
-    "confidence": 0.49
+    "confidence": 0
   },
   "maha_gharkul": {
     "lastVerified": "2026-12-29T21:36:10.576Z",
@@ -2231,19 +2231,19 @@
     "confidence": 0
   },
   "maha_shravan_bal": {
-    "lastVerified": "2026-11-22T21:34:01.799Z",
+    "lastVerified": "2026-12-31T21:34:08.452Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
   },
   "maha_yellow_ration": {
-    "lastVerified": "2026-11-22T21:36:16.305Z",
+    "lastVerified": "2026-12-31T21:36:19.251Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
   },
   "maha_yuva_karya": {
-    "lastVerified": "2026-11-22T21:36:22.258Z",
+    "lastVerified": "2026-12-31T21:36:33.342Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -2255,7 +2255,7 @@
     "confidence": 0
   },
   "maha_tribal_scholarship": {
-    "lastVerified": "2026-11-22T21:35:11.317Z",
+    "lastVerified": "2026-12-31T21:35:29.220Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -2304,7 +2304,7 @@
     "confidence": 0
   },
   "maha_smart_solar": {
-    "lastVerified": "2026-11-22T21:34:20.011Z",
+    "lastVerified": "2026-12-31T21:34:39.215Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -2366,10 +2366,11 @@
     "confidence": 0
   },
   "maha_women_professional_fee": {
-    "lastVerified": "2026-11-22T21:35:36.091Z",
+    "lastVerified": "2026-12-31T21:36:11.554Z",
     "httpStatus": 200,
     "linkAlive": true,
-    "confidence": 0
+    "confidence": 1,
+    "isActive": true
   },
   "maha_kukut_palan_karj": {
     "lastVerified": "2026-12-29T21:37:00.166Z",
@@ -2378,7 +2379,7 @@
     "confidence": 0
   },
   "maha_shiv_chhatrapati_sports": {
-    "lastVerified": "2026-11-22T21:33:47.504Z",
+    "lastVerified": "2026-12-31T21:33:55.311Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -2396,19 +2397,19 @@
     "confidence": 0
   },
   "maha_vjnt_scholarship": {
-    "lastVerified": "2026-11-22T21:35:23.794Z",
+    "lastVerified": "2026-12-31T21:35:41.802Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
   },
   "maha_sthalantar_kamgar": {
-    "lastVerified": "2026-11-22T21:34:32.673Z",
+    "lastVerified": "2026-12-31T21:34:53.723Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
   },
   "maha_slum_sanitation": {
-    "lastVerified": "2026-11-22T21:34:18.837Z",
+    "lastVerified": "2026-12-31T21:34:38.350Z",
     "confidence": 0,
     "httpStatus": 200,
     "linkAlive": true
@@ -2420,7 +2421,7 @@
     "confidence": 0
   },
   "maha_teerth_darshan": {
-    "lastVerified": "2026-11-22T21:34:57.772Z",
+    "lastVerified": "2026-12-31T21:35:16.557Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
@@ -4017,7 +4018,7 @@
     "lastVerified": "2026-12-29T21:34:53.985Z"
   },
   "maha_women_farmer_empowerment": {
-    "lastVerified": "2026-12-29T21:34:55.404Z",
+    "lastVerified": "2026-12-31T21:35:54.882Z",
     "httpStatus": 200,
     "linkAlive": true,
     "confidence": 0
