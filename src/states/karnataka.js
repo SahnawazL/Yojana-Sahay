@@ -1599,4 +1599,21 @@ export const KARNATAKA_SCHEMES = [
   },
   // </auto-scheme id="karnataka_backward_classes_welfare_2">
 
+  // <auto-scheme id="karnataka_shakti"> added by Scheme Discovery agent on 2026-12-30 · source: https://www.karnataka.com/govt/shakti-scheme-karnataka/
+  {
+    id: "karnataka_shakti",
+    icon: "👩", color: "#BE185D", scope: "state", state: "Karnataka",
+    ministry: { en: "Government of Karnataka", hi: "कर्नाटक सरकार" },
+    name:    { en: "Shakti Scheme Karnataka", hi: "शक्ति योजना कर्नाटक" },
+    benefit: { en: "Free travel on state-run buses for women", hi: "राज्य संचालित बसों पर महिलाओं के लिए मुफ्त यात्रा" },
+    tag:     { en: "Transport", hi: "परिवहन" },
+    annual: 0,
+    apply:   { en: "https://www.karnataka.com/govt/shakti-scheme-karnataka/", hi: "https://www.karnataka.com/govt/shakti-scheme-karnataka/" }, applyType: "offline",
+    docs:    { en: ["Smart Card Application Form"],
+               hi: ["स्मार्ट कार्ड आवेदन फॉर्म"] },
+    autoAdded: "2026-12-30", source: "https://www.karnataka.com/govt/shakti-scheme-karnataka/",
+    match: (a) => a.state === "Karnataka" && a.who === "women",
+  },
+  // </auto-scheme id="karnataka_shakti">
+
 ];
